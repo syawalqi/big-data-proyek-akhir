@@ -1,0 +1,25 @@
+# Environments & caches
+.venv-spark/
+.venv-ml/
+__pycache__/
+*.py[cod]
+*.log
+
+# Large raw datasets
+*.pbf
+poi_full.csv
+poi_sample_500k.csv
+Rencana*.csv
+
+# Coursework reports, personal notes & local tooling
+deliverables/
+docs/
+paper/
+briefing.md
+Panduan*.pdf
+AGENTS.md
+*PLAN*.md
+*CHECKPOINTS*.md
+*HANDOFF*.md
+*CODEX*.md
+scripts/week9_logs/

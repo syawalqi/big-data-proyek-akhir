@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dasbor Klasifikasi Kategori Tempat — Minggu 12</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/app.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap mast">
+      <strong>Proyek Akhir Big Data · v2.5</strong>
+      <nav class="nav-links">
+        <a href="#uji">Uji Prediksi</a>
+        <a href="#peta">Peta OSM</a>
+        <a href="#perbandingan">Perbandingan Model</a>
+        <a href="#grafik">Grafik Interaktif</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <header class="intro">
+      <p class="eyebrow">OPENSTREETMAP INDONESIA · MINGGU 12 · 3 ALGORITMA</p>
+      <h1>Prediksi kategori tempat dari nama</h1>
+      <p>Uji model terbaik Minggu 12 (Word+Char TF-IDF + SGD log-loss sqrt), atur ambang penolakan secara langsung, dan jelajahi grafik interaktif hasil validasi.</p>
+    </header>
+
+    <section class="kpi-strip" aria-label="Ringkasan metrik utama">
+      <div class="kpi panel">
+        <span class="kpi-label">Akurasi Validasi (B2)</span>
+        <strong id="kpi-acc">—</strong>
+        <small id="kpi-acc-delta">Memuat…</small>
+      </div>
+      <div class="kpi panel">
+        <span class="kpi-label">Macro-F1 (123 kelas)</span>
+        <strong id="kpi-f1">—</strong>
+        <small id="kpi-f1-delta">Memuat…</small>
+      </div>
+      <div class="kpi panel">
+        <span class="kpi-label">Status Konvergensi</span>
+        <strong id="kpi-conv">—</strong>
+        <small id="kpi-runtime">Memuat…</small>
+      </div>
+      <div class="kpi panel">
+        <span class="kpi-label">Ambang Penolakan Aktif</span>
+        <strong id="kpi-abst">—</strong>
+        <small id="kpi-abst-detail">Geser ambang di bawah</small>
+      </div>
+    </section>
+
+    <section id="uji" class="workbench" aria-label="Uji prediksi">
+      <div class="input-panel panel">
+        <form id="predict-form">
+          <label for="name">Nama tempat</label>
+          <div class="field">
+            <input id="name" name="name" maxlength="200" required placeholder="Misalnya SUROKOPI atau RM Pak Bambang" autocomplete="off">
+            <button id="submit" type="submit">Prediksi</button>
+          </div>
+        </form>
+
+        <p class="examples-label">Contoh uji cepat (kata kunci, kata majemuk, typo, ambigu, nama fiktif)</p>
+        <div class="examples">
+          <button type="button" data-example="Masjid Al Barokah">Masjid Al Barokah</button>
+          <button type="button" data-example="Pak Bambang">Pak Bambang</button>
+          <button type="button" data-example="SUROKOPI">SUROKOPI</button>
+          <button type="button" data-example="Mesjd Al-Barokah">Mesjd Al-Barokah</button>
+          <button type="button" data-example="San Myu Mi Temple">San Myu Mi Temple</button>
+        </div>
+
+        <div class="slider-box">
+          <div class="slider-head">
+            <label for="threshold">Ambang penolakan (abstention)</label>
+            <strong id="threshold-value">40%</strong>
+          </div>
+          <input id="threshold" type="range" min="0.05" max="0.95" step="0.05" value="0.40">
+          <p class="slider-hint" id="slider-live-stats">Jika skor teratas di bawah ambang, sistem menandai nama sebagai “Tidak dapat ditentukan”.</p>
+        </div>
+
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="result-panel panel">
+        <div class="result-head">
+          <h2>Tiga dugaan teratas</h2>
+          <span id="decision-badge" class="badge" hidden></span>
+        </div>
+        <p id="empty" class="empty">Pilih contoh atau masukkan nama tempat untuk melihat hasil prediksi.</p>
+        <div id="result" hidden>
+          <p id="result-name" class="result-name"></p>
+          <ol id="predictions"></ol>
+          <p id="feature-note" class="note" hidden>Tidak ada fitur kata/karakter yang dikenali model.</p>
+          <div class="rule">
+            <strong>Pembanding aturan kata kunci</strong>
+            <span id="rule-label"></span>
+            <p id="rule-detail"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="peta" class="map-section" aria-label="Peta OpenStreetMap">
+      <div class="panel">
+        <div class="chart-head">
+          <div>
+            <h2>Peta Persebaran Lokasi OpenStreetMap (309.652 POI)</h2>
+            <p id="map-status">Masukkan atau pilih nama tempat di atas untuk melihat lokasi nyatanya di peta Indonesia beserta perbandingan tag OSM asli.</p>
+          </div>
+          <button id="nominatim-btn" type="button" class="secondary-btn" disabled>Cari di OSM Live</button>
+        </div>
+        <div class="map-legend">
+          <span><i class="dot dot-match"></i> Tag OSM cocok dengan prediksi model</span>
+          <span><i class="dot dot-diff"></i> Tag OSM berbeda dari prediksi model</span>
+          <span><i class="dot dot-live"></i> Hasil pencarian OSM Live (Nominatim)</span>
+        </div>
+        <div id="osm-map" class="osm-map" aria-label="Peta interaktif OpenStreetMap"></div>
+        <ul id="map-list" class="map-list"></ul>
+      </div>
+    </section>
+
+    <section id="perbandingan" class="evaluation">
+      <header class="section-heading">
+        <div>
+          <h2>Perbandingan 3 Algoritma &amp; Baseline</h2>
+          <p id="run-summary" role="status">Memuat hasil run…</p>
+        </div>
+      </header>
+      <div class="panel metric-panel table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Model / Pendekatan</th>
+              <th scope="col">Fitur</th>
+              <th scope="col">Akurasi</th>
+              <th scope="col">Macro-F1</th>
+              <th scope="col">Waktu Fit</th>
+              <th scope="col">Konvergen</th>
+            </tr>
+          </thead>
+          <tbody id="comparison-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="grafik" class="charts-section">
+      <header class="section-heading">
+        <div>
+          <h2>Visualisasi Interaktif (4 Jenis Grafik)</h2>
+          <p>Arahkan kursor ke batang, titik, atau sel matriks untuk membaca nilai persisnya. Klik titik pada kurva penolakan untuk mengubah ambang aktif.</p>
+        </div>
+      </header>
+
+      <div class="chart-stack">
+        <article class="panel chart-card">
+          <div class="chart-head">
+            <div>
+              <h3>1. Grafik Batang — Perbandingan Bertahap (Minggu 11 → Minggu 12)</h3>
+              <p>Menjawab: seberapa besar kenaikan akurasi dan Macro-F1 dari tiap perbaikan &amp; algoritma?</p>
+            </div>
+            <div class="segmented" role="group" aria-label="Pilih metrik">
+              <button type="button" class="seg active" data-metric="both">Keduanya</button>
+              <button type="button" class="seg" data-metric="accuracy">Akurasi</button>
+              <button type="button" class="seg" data-metric="macro_f1">Macro-F1</button>
+            </div>
+          </div>
+          <div id="chart-bars" class="chart-canvas"></div>
+          <p id="tip-bars" class="chart-tip">Arahkan kursor ke salah satu model untuk melihat detail lengkap.</p>
+        </article>
+
+        <article class="panel chart-card">
+          <div class="chart-head">
+            <div>
+              <h3>2. Grafik Garis — Kurva Penolakan (Cakupan vs Ketepatan)</h3>
+              <p>Menjawab: jika model menolak menebak nama ambigu seperti “Pak Adi”, seberapa akurat sisanya?</p>
+            </div>
+          </div>
+          <div id="chart-abstention" class="chart-canvas"></div>
+          <p id="tip-abstention" class="chart-tip">Klik atau arahkan kursor ke titik ambang untuk menyinkronkan slider penolakan.</p>
+        </article>
+
+        <article class="panel chart-card">
+          <div class="chart-head">
+            <div>
+              <h3>3. Heatmap — Matriks Kebingungan 12 Kategori Terbesar</h3>
+              <p>Menjawab: kategori besar mana yang masih saling tertukar pada model terbaik B2?</p>
+            </div>
+          </div>
+          <div id="chart-heatmap" class="chart-canvas"></div>
+          <p id="tip-heatmap" class="chart-tip">Arahkan kursor ke kotak matriks untuk melihat pasangan kategori dan jumlah barisnya.</p>
+        </article>
+
+        <article class="panel chart-card">
+          <div class="chart-head">
+            <div>
+              <h3>4. Ringkasan Perbaikan Kesalahan &amp; Ambiguitas OSM Tersisa</h3>
+              <p>Menjawab: berapa kesalahan Minggu 11 yang berhasil diperbaiki, dan pasangan apa yang tersisa?</p>
+            </div>
+          </div>
+          <div id="chart-errors" class="error-grid"></div>
+          <p id="tip-errors" class="chart-tip">Arahkan kursor ke batang perbaikan untuk melihat rincian jumlah baris validasi.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "week11_run": "run-20261117-010632",
+  "week12_best": "B2_word50k_char50k_logreg_sqrt",
+  "both_right": 19938,
+  "fixed_in_week12": 4361,
+  "regressed_in_week12": 668,
+  "both_wrong": 6004,
+  "net_correct_gain": 3693,
+  "rule_right_w11_wrong_total": 1582,
+  "rule_right_w11_wrong_fixed": 1377,
+  "w11_refugee_housing_preds": 1205,
+  "w12_refugee_housing_preds": 29,
+  "top10_remaining_confused_pairs": [
+    {
+      "reference": "amenity=cafe",
+      "prediction": "amenity=restaurant",
+      "count": 186
+    },
+    {
+      "reference": "amenity=townhall",
+      "prediction": "office=government",
+      "count": 146
+    },
+    {
+      "reference": "amenity=fast_food",
+      "prediction": "amenity=restaurant",
+      "count": 146
+    },
+    {
+      "reference": "amenity=school",
+      "prediction": "amenity=kindergarten",
+      "count": 108
+    },
+    {
+      "reference": "shop=kiosk",
+      "prediction": "amenity=restaurant",
+      "count": 100
+    },
+    {
+      "reference": "tourism=hotel",
+      "prediction": "amenity=restaurant",
+      "count": 99
+    },
+    {
+      "reference": "amenity=hospital",
+      "prediction": "amenity=clinic",
+      "count": 98
+    },
+    {
+      "reference": "amenity=atm",
+      "prediction": "amenity=bank",
+      "count": 95
+    },
+    {
+      "reference": "amenity=restaurant",
+      "prediction": "amenity=cafe",
+      "count": 89
+    },
+    {
+      "reference": "tourism=hotel",
+      "prediction": "tourism=guest_house",
+      "count": 87
+    }
+  ]
+}

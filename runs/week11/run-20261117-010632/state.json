@@ -1,0 +1,57 @@
+{
+  "config": {
+    "features": 20000,
+    "ngrams": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "solver": "saga",
+    "C": 1.0,
+    "tol": 0.001,
+    "max_iter": 1000,
+    "seed": 42,
+    "class_weight": "balanced"
+  },
+  "checkpoints": {
+    "W11-01": {
+      "result": "passed",
+      "detail": "runtime, input hashes/counts, composite keys and cgroup limits verified",
+      "time": 1794852495.6402311
+    },
+    "W11-02": {
+      "result": "passed",
+      "detail": "quoted CSV fixture, rule fallback/tokenization, name-only feature boundary; rules derived from train",
+      "time": 1794852497.8891146
+    },
+    "W11-03": {
+      "result": "passed",
+      "detail": "full fit, saved model and reload match; converged=False",
+      "time": 1794853702.4140916
+    },
+    "W11-04": {
+      "result": "passed",
+      "detail": "validation predictions independently rechecked; three chart types saved; test untouched",
+      "time": 1794853713.1655307
+    }
+  },
+  "status": "completed",
+  "source_sha256": "6231bd482dee7a92e1165105e62d55847aee4d69e6c64b7d3a56705630e85ec9",
+  "input_hashes": {
+    "train": "4eafe36375df60654bc14128b805e44de882dc45174074047978160683904a6a",
+    "val": "3b4faae7bf22114da9db725cf7efbd1371894c0f5e18ed4d8c81601d32977fa3",
+    "test": "5811c12809f4ec204deec0a2060d2d0bd94f5ded39016e119eb0c4f0043df7f9"
+  },
+  "command": [
+    "/home/galih/Projects/SEM 7/Big Data/data/scripts/week11/run.py",
+    "--run-id",
+    "run-20261117-010632"
+  ],
+  "training_seconds": 1202.5381078720093,
+  "training_warnings": [
+    "The max_iter was reached which means the coef_ did not converge"
+  ],
+  "converged": false,
+  "model_sha256": "fe99695a1a06e3f9f0c150983c77b5068949c6d2e4502e418343aa66080ae31a",
+  "elapsed_seconds": 1286.7334055900574
+}

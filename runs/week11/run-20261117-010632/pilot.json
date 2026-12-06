@@ -1,0 +1,6 @@
+{
+  "rows": 12300,
+  "warnings": [
+    "The max_iter was reached which means the coef_ did not converge"
+  ]
+}

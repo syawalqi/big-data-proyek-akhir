@@ -1,0 +1,935 @@
+{
+  "evaluated_at": "2026-11-29T23:28:50+0700",
+  "split": "test",
+  "rows": 30971,
+  "classes": 123,
+  "input_hashes": {
+    "train": "4eafe36375df60654bc14128b805e44de882dc45174074047978160683904a6a",
+    "val": "3b4faae7bf22114da9db725cf7efbd1371894c0f5e18ed4d8c81601d32977fa3",
+    "test": "5811c12809f4ec204deec0a2060d2d0bd94f5ded39016e119eb0c4f0043df7f9"
+  },
+  "model_hashes": {
+    "week11": "fe99695a1a06e3f9f0c150983c77b5068949c6d2e4502e418343aa66080ae31a",
+    "week12_b2": "130c3f811b4f0d445aa28e5eb478a0063c4ecc37b6876119ad4bd183ed422645"
+  },
+  "keyword_rules": {
+    "accuracy": 0.5298182170417487,
+    "macro_f1": 0.25097002479643443,
+    "weighted_f1": 0.49456209080096225,
+    "rows": 30971,
+    "refugee_housing_preds": 3,
+    "coverage": 0.5702108424009558
+  },
+  "week11_logreg_balanced": {
+    "accuracy": 0.6673016693035421,
+    "macro_f1": 0.482324118145608,
+    "weighted_f1": 0.7052798011385467,
+    "rows": 30971,
+    "refugee_housing_preds": 1122,
+    "predict_seconds": 0.23
+  },
+  "week12_b2_final": {
+    "accuracy": 0.7853798714926867,
+    "macro_f1": 0.5943577694148472,
+    "weighted_f1": 0.7791170668257138,
+    "rows": 30971,
+    "refugee_housing_preds": 34,
+    "predict_seconds": 2.08
+  },
+  "val_vs_test_gap_b2": {
+    "val_accuracy": 0.784572664750896,
+    "test_accuracy": 0.7853798714926867,
+    "accuracy_diff": 0.0008072067417906892,
+    "val_macro_f1": 0.5885176069943812,
+    "test_macro_f1": 0.5943577694148472,
+    "macro_f1_diff": 0.005840162420466033
+  },
+  "abstention_curve_test": [
+    {
+      "threshold": 0.05,
+      "answered": 30945,
+      "abstained": 26,
+      "coverage": 0.9991605049885377,
+      "accuracy_on_answered": 0.7860397479398934
+    },
+    {
+      "threshold": 0.1,
+      "answered": 29561,
+      "abstained": 1410,
+      "coverage": 0.9544735397630041,
+      "accuracy_on_answered": 0.8142485030952945
+    },
+    {
+      "threshold": 0.15,
+      "answered": 28251,
+      "abstained": 2720,
+      "coverage": 0.912175906493171,
+      "accuracy_on_answered": 0.8376694630278574
+    },
+    {
+      "threshold": 0.2,
+      "answered": 27270,
+      "abstained": 3701,
+      "coverage": 0.8805011139453037,
+      "accuracy_on_answered": 0.8537953795379538
+    },
+    {
+      "threshold": 0.25,
+      "answered": 26446,
+      "abstained": 4525,
+      "coverage": 0.8538955797358819,
+      "accuracy_on_answered": 0.8661423277622324
+    },
+    {
+      "threshold": 0.3,
+      "answered": 25600,
+      "abstained": 5371,
+      "coverage": 0.8265797035936844,
+      "accuracy_on_answered": 0.876875
+    },
+    {
+      "threshold": 0.35,
+      "answered": 24606,
+      "abstained": 6365,
+      "coverage": 0.7944851635400859,
+      "accuracy_on_answered": 0.8892546533365846
+    },
+    {
+      "threshold": 0.4,
+      "answered": 23621,
+      "abstained": 7350,
+      "coverage": 0.762681217913532,
+      "accuracy_on_answered": 0.901274289826849
+    },
+    {
+      "threshold": 0.45,
+      "answered": 22380,
+      "abstained": 8591,
+      "coverage": 0.7226114752510413,
+      "accuracy_on_answered": 0.9156389633601429
+    },
+    {
+      "threshold": 0.5,
+      "answered": 21021,
+      "abstained": 9950,
+      "coverage": 0.6787317167672985,
+      "accuracy_on_answered": 0.9283097854526426
+    },
+    {
+      "threshold": 0.55,
+      "answered": 19605,
+      "abstained": 11366,
+      "coverage": 0.6330115269122728,
+      "accuracy_on_answered": 0.9395562356541699
+    },
+    {
+      "threshold": 0.6,
+      "answered": 17823,
+      "abstained": 13148,
+      "coverage": 0.5754738303574312,
+      "accuracy_on_answered": 0.952140492621893
+    },
+    {
+      "threshold": 0.65,
+      "answered": 15525,
+      "abstained": 15446,
+      "coverage": 0.5012753866520293,
+      "accuracy_on_answered": 0.9647020933977456
+    },
+    {
+      "threshold": 0.7,
+      "answered": 12897,
+      "abstained": 18074,
+      "coverage": 0.41642181395499017,
+      "accuracy_on_answered": 0.9761184771652323
+    },
+    {
+      "threshold": 0.75,
+      "answered": 10456,
+      "abstained": 20515,
+      "coverage": 0.33760614768654545,
+      "accuracy_on_answered": 0.9846977811782709
+    },
+    {
+      "threshold": 0.8,
+      "answered": 8364,
+      "abstained": 22607,
+      "coverage": 0.27005908753349905,
+      "accuracy_on_answered": 0.9904351984696318
+    },
+    {
+      "threshold": 0.85,
+      "answered": 6508,
+      "abstained": 24463,
+      "coverage": 0.21013205902295695,
+      "accuracy_on_answered": 0.9950829748002459
+    },
+    {
+      "threshold": 0.9,
+      "answered": 4161,
+      "abstained": 26810,
+      "coverage": 0.13435149010364533,
+      "accuracy_on_answered": 0.9961547704878635
+    },
+    {
+      "threshold": 0.95,
+      "answered": 986,
+      "abstained": 29985,
+      "coverage": 0.0318362338962255,
+      "accuracy_on_answered": 0.9979716024340771
+    }
+  ],
+  "worst10": [
+    "shop=general",
+    "tourism=chalet",
+    "office=yes",
+    "leisure=resort",
+    "shop=coffee",
+    "amenity=townhall",
+    "shop=yes",
+    "shop=stationery",
+    "tourism=apartment",
+    "office=educational_institution"
+  ],
+  "per_class": {
+    "amenity=animal_boarding": {
+      "precision": 0.7352941176470589,
+      "recall": 1.0,
+      "f1-score": 0.847457627118644,
+      "support": 25.0
+    },
+    "amenity=atm": {
+      "precision": 0.7803921568627451,
+      "recall": 0.6722972972972973,
+      "f1-score": 0.7223230490018149,
+      "support": 296.0
+    },
+    "amenity=bank": {
+      "precision": 0.8728323699421965,
+      "recall": 0.9041916167664671,
+      "f1-score": 0.888235294117647,
+      "support": 835.0
+    },
+    "amenity=bar": {
+      "precision": 0.532258064516129,
+      "recall": 0.44594594594594594,
+      "f1-score": 0.4852941176470588,
+      "support": 74.0
+    },
+    "amenity=bureau_de_change": {
+      "precision": 0.8823529411764706,
+      "recall": 0.6818181818181818,
+      "f1-score": 0.7692307692307693,
+      "support": 22.0
+    },
+    "amenity=bus_station": {
+      "precision": 0.7456140350877193,
+      "recall": 0.6746031746031746,
+      "f1-score": 0.7083333333333334,
+      "support": 126.0
+    },
+    "amenity=cafe": {
+      "precision": 0.7397078353253652,
+      "recall": 0.645422943221321,
+      "f1-score": 0.6893564356435643,
+      "support": 863.0
+    },
+    "amenity=car_wash": {
+      "precision": 0.8478260869565217,
+      "recall": 0.78,
+      "f1-score": 0.8125,
+      "support": 50.0
+    },
+    "amenity=clinic": {
+      "precision": 0.8123595505617978,
+      "recall": 0.8936959208899876,
+      "f1-score": 0.8510888758092996,
+      "support": 809.0
+    },
+    "amenity=college": {
+      "precision": 0.5728155339805825,
+      "recall": 0.5175438596491229,
+      "f1-score": 0.543778801843318,
+      "support": 114.0
+    },
+    "amenity=community_centre": {
+      "precision": 0.44155844155844154,
+      "recall": 0.4892086330935252,
+      "f1-score": 0.4641638225255973,
+      "support": 139.0
+    },
+    "amenity=courthouse": {
+      "precision": 0.5666666666666667,
+      "recall": 0.6538461538461539,
+      "f1-score": 0.6071428571428571,
+      "support": 26.0
+    },
+    "amenity=dentist": {
+      "precision": 0.8490566037735849,
+      "recall": 0.8490566037735849,
+      "f1-score": 0.8490566037735849,
+      "support": 53.0
+    },
+    "amenity=doctors": {
+      "precision": 0.5811965811965812,
+      "recall": 0.6938775510204082,
+      "f1-score": 0.6325581395348837,
+      "support": 98.0
+    },
+    "amenity=drinking_water": {
+      "precision": 0.8064516129032258,
+      "recall": 0.7575757575757576,
+      "f1-score": 0.78125,
+      "support": 33.0
+    },
+    "amenity=fast_food": {
+      "precision": 0.6783216783216783,
+      "recall": 0.49743589743589745,
+      "f1-score": 0.5739644970414202,
+      "support": 390.0
+    },
+    "amenity=ferry_terminal": {
+      "precision": 0.7333333333333333,
+      "recall": 0.625,
+      "f1-score": 0.6748466257668712,
+      "support": 88.0
+    },
+    "amenity=fire_station": {
+      "precision": 0.9230769230769231,
+      "recall": 0.7058823529411765,
+      "f1-score": 0.8,
+      "support": 34.0
+    },
+    "amenity=food_court": {
+      "precision": 0.40476190476190477,
+      "recall": 0.21794871794871795,
+      "f1-score": 0.2833333333333333,
+      "support": 78.0
+    },
+    "amenity=fuel": {
+      "precision": 0.9688149688149689,
+      "recall": 0.9872881355932204,
+      "f1-score": 0.9779643231899265,
+      "support": 472.0
+    },
+    "amenity=grave_yard": {
+      "precision": 0.9166666666666666,
+      "recall": 0.8870967741935484,
+      "f1-score": 0.9016393442622951,
+      "support": 62.0
+    },
+    "amenity=hospital": {
+      "precision": 0.9426229508196722,
+      "recall": 0.6068601583113457,
+      "f1-score": 0.7383627608346709,
+      "support": 379.0
+    },
+    "amenity=ice_cream": {
+      "precision": 0.6571428571428571,
+      "recall": 0.71875,
+      "f1-score": 0.6865671641791045,
+      "support": 32.0
+    },
+    "amenity=kindergarten": {
+      "precision": 0.8531375166889186,
+      "recall": 0.9424778761061947,
+      "f1-score": 0.8955851436580238,
+      "support": 678.0
+    },
+    "amenity=library": {
+      "precision": 0.9027777777777778,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.8843537414965986,
+      "support": 75.0
+    },
+    "amenity=marketplace": {
+      "precision": 0.8104395604395604,
+      "recall": 0.7356608478802993,
+      "f1-score": 0.7712418300653595,
+      "support": 401.0
+    },
+    "amenity=motorcycle_parking": {
+      "precision": 0.6923076923076923,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.45,
+      "support": 27.0
+    },
+    "amenity=parking": {
+      "precision": 0.7735849056603774,
+      "recall": 0.6776859504132231,
+      "f1-score": 0.7224669603524229,
+      "support": 121.0
+    },
+    "amenity=pharmacy": {
+      "precision": 0.9395770392749244,
+      "recall": 0.9228486646884273,
+      "f1-score": 0.9311377245508982,
+      "support": 337.0
+    },
+    "amenity=place_of_worship": {
+      "precision": 0.9838767466857757,
+      "recall": 0.9715195471431098,
+      "f1-score": 0.977659101023587,
+      "support": 5653.0
+    },
+    "amenity=police": {
+      "precision": 0.9163636363636364,
+      "recall": 0.9197080291970803,
+      "f1-score": 0.9180327868852459,
+      "support": 274.0
+    },
+    "amenity=post_office": {
+      "precision": 0.9078014184397163,
+      "recall": 0.8533333333333334,
+      "f1-score": 0.8797250859106529,
+      "support": 150.0
+    },
+    "amenity=prep_school": {
+      "precision": 0.4074074074074074,
+      "recall": 0.5,
+      "f1-score": 0.4489795918367347,
+      "support": 22.0
+    },
+    "amenity=prison": {
+      "precision": 0.875,
+      "recall": 0.84,
+      "f1-score": 0.8571428571428571,
+      "support": 25.0
+    },
+    "amenity=public_building": {
+      "precision": 0.5,
+      "recall": 0.125,
+      "f1-score": 0.2,
+      "support": 104.0
+    },
+    "amenity=refugee_housing": {
+      "precision": 0.6764705882352942,
+      "recall": 0.7931034482758621,
+      "f1-score": 0.7301587301587301,
+      "support": 29.0
+    },
+    "amenity=restaurant": {
+      "precision": 0.5609824169690204,
+      "recall": 0.8343711083437111,
+      "f1-score": 0.670894526034713,
+      "support": 2409.0
+    },
+    "amenity=school": {
+      "precision": 0.9530469530469531,
+      "recall": 0.9461939003223407,
+      "f1-score": 0.9496080627099664,
+      "support": 4033.0
+    },
+    "amenity=shelter": {
+      "precision": 0.5263157894736842,
+      "recall": 0.5555555555555556,
+      "f1-score": 0.5405405405405406,
+      "support": 54.0
+    },
+    "amenity=social_facility": {
+      "precision": 0.845360824742268,
+      "recall": 0.7068965517241379,
+      "f1-score": 0.7699530516431925,
+      "support": 116.0
+    },
+    "amenity=studio": {
+      "precision": 0.6,
+      "recall": 0.8181818181818182,
+      "f1-score": 0.6923076923076923,
+      "support": 22.0
+    },
+    "amenity=toilets": {
+      "precision": 0.9393939393939394,
+      "recall": 0.8857142857142857,
+      "f1-score": 0.9117647058823529,
+      "support": 35.0
+    },
+    "amenity=townhall": {
+      "precision": 0.27419354838709675,
+      "recall": 0.08762886597938144,
+      "f1-score": 0.1328125,
+      "support": 194.0
+    },
+    "amenity=university": {
+      "precision": 0.671957671957672,
+      "recall": 0.6902173913043478,
+      "f1-score": 0.6809651474530831,
+      "support": 184.0
+    },
+    "amenity=vending_machine": {
+      "precision": 1.0,
+      "recall": 0.9583333333333334,
+      "f1-score": 0.9787234042553191,
+      "support": 24.0
+    },
+    "emergency=fire_hydrant": {
+      "precision": 0.9696969696969697,
+      "recall": 0.9411764705882353,
+      "f1-score": 0.9552238805970149,
+      "support": 34.0
+    },
+    "emergency=yes": {
+      "precision": 0.8431372549019608,
+      "recall": 0.86,
+      "f1-score": 0.8514851485148515,
+      "support": 50.0
+    },
+    "leisure=fitness_centre": {
+      "precision": 0.7368421052631579,
+      "recall": 0.717948717948718,
+      "f1-score": 0.7272727272727273,
+      "support": 39.0
+    },
+    "leisure=garden": {
+      "precision": 0.39473684210526316,
+      "recall": 0.39473684210526316,
+      "f1-score": 0.39473684210526316,
+      "support": 38.0
+    },
+    "leisure=nature_reserve": {
+      "precision": 0.6785714285714286,
+      "recall": 0.7037037037037037,
+      "f1-score": 0.6909090909090909,
+      "support": 27.0
+    },
+    "leisure=park": {
+      "precision": 0.7346938775510204,
+      "recall": 0.62882096069869,
+      "f1-score": 0.6776470588235294,
+      "support": 458.0
+    },
+    "leisure=pitch": {
+      "precision": 0.8018181818181818,
+      "recall": 0.8732673267326733,
+      "f1-score": 0.8360189573459715,
+      "support": 505.0
+    },
+    "leisure=playground": {
+      "precision": 0.6842105263157895,
+      "recall": 0.5416666666666666,
+      "f1-score": 0.6046511627906976,
+      "support": 24.0
+    },
+    "leisure=resort": {
+      "precision": 0.07692307692307693,
+      "recall": 0.03333333333333333,
+      "f1-score": 0.046511627906976744,
+      "support": 30.0
+    },
+    "leisure=sports_centre": {
+      "precision": 0.5929203539823009,
+      "recall": 0.4855072463768116,
+      "f1-score": 0.5338645418326693,
+      "support": 138.0
+    },
+    "leisure=stadium": {
+      "precision": 0.6111111111111112,
+      "recall": 0.46808510638297873,
+      "f1-score": 0.5301204819277109,
+      "support": 47.0
+    },
+    "leisure=swimming_pool": {
+      "precision": 0.6612903225806451,
+      "recall": 0.7321428571428571,
+      "f1-score": 0.6949152542372882,
+      "support": 56.0
+    },
+    "leisure=water_park": {
+      "precision": 0.5,
+      "recall": 0.4166666666666667,
+      "f1-score": 0.45454545454545453,
+      "support": 24.0
+    },
+    "office=association": {
+      "precision": 0.23076923076923078,
+      "recall": 0.23076923076923078,
+      "f1-score": 0.23076923076923078,
+      "support": 26.0
+    },
+    "office=company": {
+      "precision": 0.5084745762711864,
+      "recall": 0.5597014925373134,
+      "f1-score": 0.5328596802841918,
+      "support": 268.0
+    },
+    "office=educational_institution": {
+      "precision": 0.3181818181818182,
+      "recall": 0.1,
+      "f1-score": 0.15217391304347827,
+      "support": 70.0
+    },
+    "office=government": {
+      "precision": 0.821206743566992,
+      "recall": 0.9051344743276284,
+      "f1-score": 0.8611304954640614,
+      "support": 2045.0
+    },
+    "office=insurance": {
+      "precision": 0.6764705882352942,
+      "recall": 0.8214285714285714,
+      "f1-score": 0.7419354838709677,
+      "support": 28.0
+    },
+    "office=ngo": {
+      "precision": 0.34375,
+      "recall": 0.24444444444444444,
+      "f1-score": 0.2857142857142857,
+      "support": 45.0
+    },
+    "office=security": {
+      "precision": 0.7916666666666666,
+      "recall": 0.76,
+      "f1-score": 0.7755102040816326,
+      "support": 25.0
+    },
+    "office=telecommunication": {
+      "precision": 0.5581395348837209,
+      "recall": 0.6857142857142857,
+      "f1-score": 0.6153846153846154,
+      "support": 35.0
+    },
+    "office=yes": {
+      "precision": 0.16666666666666666,
+      "recall": 0.02654867256637168,
+      "f1-score": 0.04580152671755725,
+      "support": 113.0
+    },
+    "shop=bakery": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6616541353383458,
+      "f1-score": 0.6641509433962264,
+      "support": 133.0
+    },
+    "shop=beauty": {
+      "precision": 0.4358974358974359,
+      "recall": 0.2698412698412698,
+      "f1-score": 0.3333333333333333,
+      "support": 63.0
+    },
+    "shop=bicycle": {
+      "precision": 0.37209302325581395,
+      "recall": 0.5517241379310345,
+      "f1-score": 0.4444444444444444,
+      "support": 29.0
+    },
+    "shop=books": {
+      "precision": 0.68,
+      "recall": 0.4594594594594595,
+      "f1-score": 0.5483870967741935,
+      "support": 37.0
+    },
+    "shop=car": {
+      "precision": 0.6698113207547169,
+      "recall": 0.7029702970297029,
+      "f1-score": 0.6859903381642513,
+      "support": 101.0
+    },
+    "shop=car_parts": {
+      "precision": 0.4444444444444444,
+      "recall": 0.3076923076923077,
+      "f1-score": 0.36363636363636365,
+      "support": 26.0
+    },
+    "shop=car_repair": {
+      "precision": 0.5905511811023622,
+      "recall": 0.5905511811023622,
+      "f1-score": 0.5905511811023622,
+      "support": 127.0
+    },
+    "shop=clothes": {
+      "precision": 0.4847161572052402,
+      "recall": 0.5211267605633803,
+      "f1-score": 0.502262443438914,
+      "support": 213.0
+    },
+    "shop=coffee": {
+      "precision": 1.0,
+      "recall": 0.0625,
+      "f1-score": 0.11764705882352941,
+      "support": 32.0
+    },
+    "shop=computer": {
+      "precision": 0.6153846153846154,
+      "recall": 0.631578947368421,
+      "f1-score": 0.6233766233766234,
+      "support": 38.0
+    },
+    "shop=convenience": {
+      "precision": 0.9208103130755064,
+      "recall": 0.8176614881439084,
+      "f1-score": 0.8661758336942399,
+      "support": 1223.0
+    },
+    "shop=copyshop": {
+      "precision": 0.7358490566037735,
+      "recall": 0.65,
+      "f1-score": 0.6902654867256637,
+      "support": 60.0
+    },
+    "shop=department_store": {
+      "precision": 0.23076923076923078,
+      "recall": 0.15384615384615385,
+      "f1-score": 0.18461538461538463,
+      "support": 39.0
+    },
+    "shop=doityourself": {
+      "precision": 0.5416666666666666,
+      "recall": 0.3611111111111111,
+      "f1-score": 0.43333333333333335,
+      "support": 36.0
+    },
+    "shop=electronics": {
+      "precision": 0.6590909090909091,
+      "recall": 0.43283582089552236,
+      "f1-score": 0.5225225225225225,
+      "support": 67.0
+    },
+    "shop=florist": {
+      "precision": 0.6153846153846154,
+      "recall": 0.8,
+      "f1-score": 0.6956521739130435,
+      "support": 20.0
+    },
+    "shop=furniture": {
+      "precision": 0.6206896551724138,
+      "recall": 0.5454545454545454,
+      "f1-score": 0.5806451612903226,
+      "support": 66.0
+    },
+    "shop=general": {
+      "precision": 0.05,
+      "recall": 0.018518518518518517,
+      "f1-score": 0.02702702702702703,
+      "support": 54.0
+    },
+    "shop=gift": {
+      "precision": 0.7142857142857143,
+      "recall": 0.47619047619047616,
+      "f1-score": 0.5714285714285714,
+      "support": 42.0
+    },
+    "shop=greengrocer": {
+      "precision": 0.475,
+      "recall": 0.4418604651162791,
+      "f1-score": 0.4578313253012048,
+      "support": 43.0
+    },
+    "shop=hairdresser": {
+      "precision": 0.7410714285714286,
+      "recall": 0.7830188679245284,
+      "f1-score": 0.7614678899082569,
+      "support": 106.0
+    },
+    "shop=hardware": {
+      "precision": 0.30246913580246915,
+      "recall": 0.5268817204301075,
+      "f1-score": 0.3843137254901961,
+      "support": 93.0
+    },
+    "shop=jewelry": {
+      "precision": 0.6842105263157895,
+      "recall": 0.7428571428571429,
+      "f1-score": 0.7123287671232876,
+      "support": 35.0
+    },
+    "shop=kiosk": {
+      "precision": 0.3713163064833006,
+      "recall": 0.4543269230769231,
+      "f1-score": 0.40864864864864864,
+      "support": 416.0
+    },
+    "shop=laundry": {
+      "precision": 0.9012345679012346,
+      "recall": 0.776595744680851,
+      "f1-score": 0.8342857142857143,
+      "support": 94.0
+    },
+    "shop=mall": {
+      "precision": 0.5959595959595959,
+      "recall": 0.6704545454545454,
+      "f1-score": 0.6310160427807486,
+      "support": 88.0
+    },
+    "shop=massage": {
+      "precision": 0.6530612244897959,
+      "recall": 0.6956521739130435,
+      "f1-score": 0.6736842105263158,
+      "support": 46.0
+    },
+    "shop=mobile_phone": {
+      "precision": 0.7132352941176471,
+      "recall": 0.8016528925619835,
+      "f1-score": 0.754863813229572,
+      "support": 121.0
+    },
+    "shop=motorcycle": {
+      "precision": 0.59,
+      "recall": 0.6210526315789474,
+      "f1-score": 0.6051282051282051,
+      "support": 95.0
+    },
+    "shop=motorcycle_repair": {
+      "precision": 0.2777777777777778,
+      "recall": 0.2777777777777778,
+      "f1-score": 0.2777777777777778,
+      "support": 54.0
+    },
+    "shop=optician": {
+      "precision": 0.875,
+      "recall": 0.9032258064516129,
+      "f1-score": 0.8888888888888888,
+      "support": 31.0
+    },
+    "shop=outdoor": {
+      "precision": 0.6842105263157895,
+      "recall": 0.5909090909090909,
+      "f1-score": 0.6341463414634146,
+      "support": 22.0
+    },
+    "shop=pawnbroker": {
+      "precision": 0.7241379310344828,
+      "recall": 0.875,
+      "f1-score": 0.7924528301886793,
+      "support": 24.0
+    },
+    "shop=pet": {
+      "precision": 0.8260869565217391,
+      "recall": 0.7037037037037037,
+      "f1-score": 0.76,
+      "support": 27.0
+    },
+    "shop=seafood": {
+      "precision": 0.26666666666666666,
+      "recall": 0.19047619047619047,
+      "f1-score": 0.2222222222222222,
+      "support": 21.0
+    },
+    "shop=shoes": {
+      "precision": 0.6,
+      "recall": 0.3870967741935484,
+      "f1-score": 0.47058823529411764,
+      "support": 31.0
+    },
+    "shop=sports": {
+      "precision": 0.34375,
+      "recall": 0.44,
+      "f1-score": 0.38596491228070173,
+      "support": 25.0
+    },
+    "shop=stationery": {
+      "precision": 0.2857142857142857,
+      "recall": 0.09523809523809523,
+      "f1-score": 0.14285714285714285,
+      "support": 42.0
+    },
+    "shop=supermarket": {
+      "precision": 0.5665024630541872,
+      "recall": 0.38205980066445183,
+      "f1-score": 0.45634920634920634,
+      "support": 301.0
+    },
+    "shop=ticket": {
+      "precision": 0.7586206896551724,
+      "recall": 0.5238095238095238,
+      "f1-score": 0.6197183098591549,
+      "support": 42.0
+    },
+    "shop=travel_agency": {
+      "precision": 0.5254237288135594,
+      "recall": 0.47692307692307695,
+      "f1-score": 0.5,
+      "support": 65.0
+    },
+    "shop=tyres": {
+      "precision": 0.5757575757575758,
+      "recall": 0.6785714285714286,
+      "f1-score": 0.6229508196721312,
+      "support": 28.0
+    },
+    "shop=variety_store": {
+      "precision": 0.47619047619047616,
+      "recall": 0.2631578947368421,
+      "f1-score": 0.3389830508474576,
+      "support": 38.0
+    },
+    "shop=yes": {
+      "precision": 0.2159090909090909,
+      "recall": 0.10106382978723404,
+      "f1-score": 0.13768115942028986,
+      "support": 188.0
+    },
+    "tourism=apartment": {
+      "precision": 0.29411764705882354,
+      "recall": 0.10204081632653061,
+      "f1-score": 0.15151515151515152,
+      "support": 49.0
+    },
+    "tourism=artwork": {
+      "precision": 0.7631578947368421,
+      "recall": 0.6304347826086957,
+      "f1-score": 0.6904761904761905,
+      "support": 92.0
+    },
+    "tourism=attraction": {
+      "precision": 0.39351851851851855,
+      "recall": 0.4187192118226601,
+      "f1-score": 0.40572792362768495,
+      "support": 203.0
+    },
+    "tourism=camp_site": {
+      "precision": 0.7021276595744681,
+      "recall": 0.6875,
+      "f1-score": 0.6947368421052632,
+      "support": 48.0
+    },
+    "tourism=chalet": {
+      "precision": 0.07142857142857142,
+      "recall": 0.02857142857142857,
+      "f1-score": 0.04081632653061224,
+      "support": 35.0
+    },
+    "tourism=guest_house": {
+      "precision": 0.5085995085995086,
+      "recall": 0.48364485981308414,
+      "f1-score": 0.49580838323353293,
+      "support": 428.0
+    },
+    "tourism=hostel": {
+      "precision": 0.45774647887323944,
+      "recall": 0.4276315789473684,
+      "f1-score": 0.4421768707482993,
+      "support": 152.0
+    },
+    "tourism=hotel": {
+      "precision": 0.7610256410256411,
+      "recall": 0.7134615384615385,
+      "f1-score": 0.7364764267990075,
+      "support": 1040.0
+    },
+    "tourism=information": {
+      "precision": 0.5714285714285714,
+      "recall": 0.2608695652173913,
+      "f1-score": 0.3582089552238806,
+      "support": 46.0
+    },
+    "tourism=motel": {
+      "precision": 0.29411764705882354,
+      "recall": 0.3191489361702128,
+      "f1-score": 0.30612244897959184,
+      "support": 47.0
+    },
+    "tourism=museum": {
+      "precision": 0.9137931034482759,
+      "recall": 0.8153846153846154,
+      "f1-score": 0.8617886178861789,
+      "support": 65.0
+    },
+    "tourism=viewpoint": {
+      "precision": 0.4943820224719101,
+      "recall": 0.46808510638297873,
+      "f1-score": 0.4808743169398907,
+      "support": 94.0
+    }
+  },
+  "elapsed_seconds": 6.14
+}

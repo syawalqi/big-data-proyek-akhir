@@ -1,0 +1,73 @@
+{
+  "run_id": "run-20261129-195500",
+  "status": "failed",
+  "experiments": {
+    "A1_word20k_logreg_unweighted": {
+      "id": "A1_word20k_logreg_unweighted",
+      "stage": "Stage A",
+      "description": "Word (1,2) 20k + LogReg unweighted (C=1.0)",
+      "features": "word20k",
+      "n_features": 20000,
+      "zero_feature_val_rows": 999,
+      "vectorize_seconds": 2.1,
+      "fit_seconds": 12.75,
+      "predict_seconds": 0.04,
+      "accuracy": 0.7729811759387815,
+      "macro_f1": 0.5504559641948576,
+      "weighted_f1": 0.7598937994557068,
+      "converged": true,
+      "warnings": [],
+      "refugee_housing_preds": 7
+    },
+    "A2_word20k_logreg_sqrt": {
+      "id": "A2_word20k_logreg_sqrt",
+      "stage": "Stage A",
+      "description": "Word (1,2) 20k + LogReg sqrt-weights (C=1.0)",
+      "features": "word20k",
+      "n_features": 20000,
+      "zero_feature_val_rows": 999,
+      "vectorize_seconds": 2.1,
+      "fit_seconds": 108.27,
+      "predict_seconds": 0.04,
+      "accuracy": 0.7689128539601563,
+      "macro_f1": 0.5675241065244037,
+      "weighted_f1": 0.768424131556946,
+      "converged": false,
+      "warnings": [
+        "The max_iter was reached which means the coef_ did not converge"
+      ],
+      "refugee_housing_preds": 19
+    },
+    "B1_word50k_char50k_logreg_unweighted": {
+      "id": "B1_word50k_char50k_logreg_unweighted",
+      "stage": "Stage B",
+      "description": "Word 50k + Char_wb(3-5) 50k + LogReg unweighted (C=2.0)",
+      "features": "word50k_char50k",
+      "n_features": 100000,
+      "zero_feature_val_rows": 7,
+      "vectorize_seconds": 7.97,
+      "fit_seconds": 84.03,
+      "predict_seconds": 0.12,
+      "accuracy": 0.788479545381163,
+      "macro_f1": 0.5828316675403412,
+      "weighted_f1": 0.7769304171404331,
+      "converged": true,
+      "warnings": [],
+      "refugee_housing_preds": 19
+    }
+  },
+  "source_sha256": "f3350c6ebb5f18026a0511d878a4cc59f3f49100d3315b94b22c03d978ed5bfc",
+  "input_hashes": {
+    "train": "4eafe36375df60654bc14128b805e44de882dc45174074047978160683904a6a",
+    "val": "3b4faae7bf22114da9db725cf7efbd1371894c0f5e18ed4d8c81601d32977fa3",
+    "test": "5811c12809f4ec204deec0a2060d2d0bd94f5ded39016e119eb0c4f0043df7f9"
+  },
+  "command": [
+    "/home/galih/Projects/SEM 7/Big Data/data/scripts/week12/run_experiments.py",
+    "--run-id",
+    "run-20261129-195500"
+  ],
+  "start_available_ram_gib": 3.133,
+  "safety_stop": "temperature",
+  "error": "KeyboardInterrupt('Worker received SIGTERM')"
+}
