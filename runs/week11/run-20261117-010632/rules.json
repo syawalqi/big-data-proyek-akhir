@@ -1,0 +1,3521 @@
+{
+  "cues": {
+    "santika": [
+      "tourism=hotel",
+      0.8947368421052632,
+      38
+    ],
+    "dprd": [
+      "office=government",
+      0.8393782383419689,
+      193
+    ],
+    "parkir": [
+      "amenity=parking",
+      0.8,
+      585
+    ],
+    "masjid": [
+      "amenity=place_of_worship",
+      0.9938716654650325,
+      24966
+    ],
+    "al": [
+      "amenity=place_of_worship",
+      0.8331535661318592,
+      14834
+    ],
+    "lapangan": [
+      "leisure=pitch",
+      0.806833467850417,
+      3717
+    ],
+    "tenis": [
+      "leisure=pitch",
+      0.806930693069307,
+      202
+    ],
+    "kementerian": [
+      "office=government",
+      0.8595505617977528,
+      178
+    ],
+    "sekretariat": [
+      "office=government",
+      0.9233226837060703,
+      939
+    ],
+    "imigrasi": [
+      "office=government",
+      0.9102564102564102,
+      78
+    ],
+    "bola": [
+      "leisure=pitch",
+      0.8471411901983664,
+      857
+    ],
+    "pendapatan": [
+      "office=government",
+      0.8983050847457628,
+      59
+    ],
+    "badan": [
+      "office=government",
+      0.9066147859922179,
+      514
+    ],
+    "bank": [
+      "amenity=bank",
+      0.8571076011846002,
+      4052
+    ],
+    "hotel": [
+      "tourism=hotel",
+      0.9321437547122392,
+      3979
+    ],
+    "pertamina": [
+      "amenity=fuel",
+      0.955108359133127,
+      1938
+    ],
+    "tpu": [
+      "amenity=grave_yard",
+      0.957983193277311,
+      119
+    ],
+    "smpn": [
+      "amenity=school",
+      0.9479418886198547,
+      826
+    ],
+    "steak": [
+      "amenity=restaurant",
+      0.9190751445086706,
+      173
+    ],
+    "circle": [
+      "shop=convenience",
+      0.946058091286307,
+      241
+    ],
+    "optik": [
+      "shop=optician",
+      0.9754601226993865,
+      163
+    ],
+    "baptis": [
+      "amenity=place_of_worship",
+      0.8072289156626506,
+      83
+    ],
+    "hkbp": [
+      "amenity=place_of_worship",
+      0.959731543624161,
+      149
+    ],
+    "dunkin": [
+      "amenity=fast_food",
+      0.9552238805970149,
+      67
+    ],
+    "indomaret": [
+      "shop=convenience",
+      0.9633728590250329,
+      3795
+    ],
+    "school": [
+      "amenity=school",
+      0.8067092651757188,
+      626
+    ],
+    "sd": [
+      "amenity=school",
+      0.979260935143288,
+      10608
+    ],
+    "margasatwa": [
+      "leisure=nature_reserve",
+      1.0,
+      21
+    ],
+    "suaka": [
+      "leisure=nature_reserve",
+      0.8275862068965517,
+      29
+    ],
+    "jami": [
+      "amenity=place_of_worship",
+      0.9944178628389154,
+      2508
+    ],
+    "museum": [
+      "tourism=museum",
+      0.9484536082474226,
+      388
+    ],
+    "negeri": [
+      "amenity=school",
+      0.9514490339773485,
+      12008
+    ],
+    "smp": [
+      "amenity=school",
+      0.9733985954458395,
+      4699
+    ],
+    "hospital": [
+      "amenity=hospital",
+      0.8681318681318682,
+      91
+    ],
+    "lapas": [
+      "amenity=prison",
+      0.8552631578947368,
+      76
+    ],
+    "ibis": [
+      "tourism=hotel",
+      0.9743589743589743,
+      39
+    ],
+    "barelang": [
+      "emergency=yes",
+      0.8181818181818182,
+      22
+    ],
+    "baiturrahman": [
+      "amenity=place_of_worship",
+      0.9431137724550899,
+      334
+    ],
+    "bensin": [
+      "amenity=fuel",
+      0.898989898989899,
+      99
+    ],
+    "polsek": [
+      "amenity=police",
+      0.963963963963964,
+      888
+    ],
+    "isa": [
+      "amenity=place_of_worship",
+      0.8372093023255814,
+      43
+    ],
+    "indosat": [
+      "emergency=fire_hydrant",
+      0.8482142857142857,
+      112
+    ],
+    "sman": [
+      "amenity=school",
+      0.836272040302267,
+      397
+    ],
+    "muhajirin": [
+      "amenity=place_of_worship",
+      0.9424860853432282,
+      539
+    ],
+    "falah": [
+      "amenity=place_of_worship",
+      0.8143939393939394,
+      792
+    ],
+    "seafood": [
+      "amenity=restaurant",
+      0.8909090909090909,
+      165
+    ],
+    "mesjid": [
+      "amenity=place_of_worship",
+      0.9790575916230366,
+      1719
+    ],
+    "gereja": [
+      "amenity=place_of_worship",
+      0.9880915073644625,
+      3191
+    ],
+    "perpustakaan": [
+      "amenity=library",
+      0.8280141843971631,
+      564
+    ],
+    "waterpark": [
+      "leisure=water_park",
+      0.8461538461538461,
+      52
+    ],
+    "ukhuwah": [
+      "amenity=place_of_worship",
+      0.8085106382978723,
+      47
+    ],
+    "sma": [
+      "amenity=school",
+      0.969358442387488,
+      3133
+    ],
+    "pura": [
+      "amenity=place_of_worship",
+      0.9425641025641026,
+      975
+    ],
+    "katedral": [
+      "amenity=place_of_worship",
+      0.9629629629629629,
+      27
+    ],
+    "sepakbola": [
+      "leisure=pitch",
+      0.8347826086956521,
+      115
+    ],
+    "rsud": [
+      "amenity=hospital",
+      0.9118457300275482,
+      363
+    ],
+    "bappeda": [
+      "office=government",
+      0.8205128205128205,
+      78
+    ],
+    "sakit": [
+      "amenity=hospital",
+      0.9479326186830015,
+      653
+    ],
+    "ikhlas": [
+      "amenity=place_of_worship",
+      0.9388122375524895,
+      1667
+    ],
+    "iman": [
+      "amenity=place_of_worship",
+      0.9145631067961165,
+      1030
+    ],
+    "nurul": [
+      "amenity=place_of_worship",
+      0.8855641845591594,
+      4378
+    ],
+    "huda": [
+      "amenity=place_of_worship",
+      0.8865183840217885,
+      2203
+    ],
+    "jannah": [
+      "amenity=place_of_worship",
+      0.9104084321475626,
+      759
+    ],
+    "mi": [
+      "amenity=school",
+      0.9169262720664589,
+      963
+    ],
+    "mck": [
+      "amenity=toilets",
+      0.918918918918919,
+      111
+    ],
+    "mushallah": [
+      "amenity=place_of_worship",
+      1.0,
+      90
+    ],
+    "danamon": [
+      "amenity=bank",
+      0.812807881773399,
+      203
+    ],
+    "sipil": [
+      "office=government",
+      0.8255813953488372,
+      86
+    ],
+    "mushola": [
+      "amenity=place_of_worship",
+      0.9964189794091316,
+      2234
+    ],
+    "dinas": [
+      "office=government",
+      0.8562162162162162,
+      1850
+    ],
+    "jihad": [
+      "amenity=place_of_worship",
+      0.9272727272727272,
+      220
+    ],
+    "pagi": [
+      "amenity=school",
+      0.8368495077355836,
+      711
+    ],
+    "spbu": [
+      "amenity=fuel",
+      0.9637551990493167,
+      1683
+    ],
+    "ash": [
+      "amenity=place_of_worship",
+      0.8425925925925926,
+      108
+    ],
+    "shiddiq": [
+      "amenity=place_of_worship",
+      0.8571428571428571,
+      21
+    ],
+    "coffee": [
+      "amenity=cafe",
+      0.8095238095238095,
+      1218
+    ],
+    "changer": [
+      "amenity=bureau_de_change",
+      0.8695652173913043,
+      69
+    ],
+    "money": [
+      "amenity=bureau_de_change",
+      0.8352941176470589,
+      85
+    ],
+    "hok": [
+      "amenity=place_of_worship",
+      0.8461538461538461,
+      26
+    ],
+    "pengembangan": [
+      "office=government",
+      0.8681318681318682,
+      91
+    ],
+    "penelitian": [
+      "office=government",
+      0.9047619047619048,
+      42
+    ],
+    "borma": [
+      "shop=supermarket",
+      0.875,
+      24
+    ],
+    "mcdonald": [
+      "amenity=fast_food",
+      0.945273631840796,
+      201
+    ],
+    "restoran": [
+      "amenity=restaurant",
+      0.9553072625698324,
+      179
+    ],
+    "minang": [
+      "amenity=restaurant",
+      0.9171597633136095,
+      169
+    ],
+    "hidayah": [
+      "amenity=place_of_worship",
+      0.8517538054268696,
+      1511
+    ],
+    "muttaqin": [
+      "amenity=place_of_worship",
+      0.9672544080604534,
+      794
+    ],
+    "baitul": [
+      "amenity=place_of_worship",
+      0.9631578947368421,
+      1330
+    ],
+    "ikhsan": [
+      "amenity=place_of_worship",
+      0.9078341013824884,
+      217
+    ],
+    "hokben": [
+      "amenity=fast_food",
+      0.9473684210526315,
+      76
+    ],
+    "kfc": [
+      "amenity=fast_food",
+      0.9387096774193548,
+      310
+    ],
+    "gramedia": [
+      "shop=books",
+      0.9310344827586207,
+      58
+    ],
+    "sambal": [
+      "amenity=restaurant",
+      0.9659090909090909,
+      88
+    ],
+    "bakso": [
+      "amenity=restaurant",
+      0.8061946902654867,
+      1130
+    ],
+    "baitur": [
+      "amenity=place_of_worship",
+      0.963855421686747,
+      83
+    ],
+    "sdn": [
+      "amenity=school",
+      0.9779449922158796,
+      3854
+    ],
+    "tennis": [
+      "leisure=pitch",
+      0.8468468468468469,
+      111
+    ],
+    "pengelolaan": [
+      "office=government",
+      0.9782608695652174,
+      46
+    ],
+    "bethel": [
+      "amenity=place_of_worship",
+      0.9176470588235294,
+      170
+    ],
+    "church": [
+      "amenity=place_of_worship",
+      0.9425287356321839,
+      87
+    ],
+    "kuburan": [
+      "amenity=grave_yard",
+      0.9285714285714286,
+      84
+    ],
+    "khoir": [
+      "amenity=place_of_worship",
+      0.819672131147541,
+      61
+    ],
+    "yamaha": [
+      "shop=motorcycle",
+      0.8235294117647058,
+      204
+    ],
+    "petang": [
+      "amenity=school",
+      0.9071428571428571,
+      140
+    ],
+    "maghfiroh": [
+      "amenity=place_of_worship",
+      0.8666666666666667,
+      45
+    ],
+    "alfamart": [
+      "shop=convenience",
+      0.9817318231640483,
+      2737
+    ],
+    "barkah": [
+      "amenity=place_of_worship",
+      0.8613861386138614,
+      101
+    ],
+    "islah": [
+      "amenity=place_of_worship",
+      0.8095238095238095,
+      84
+    ],
+    "swasta": [
+      "amenity=school",
+      0.8899082568807339,
+      109
+    ],
+    "kpp": [
+      "office=government",
+      0.9104477611940298,
+      67
+    ],
+    "awwabin": [
+      "amenity=place_of_worship",
+      0.95,
+      20
+    ],
+    "amin": [
+      "amenity=place_of_worship",
+      0.8807829181494662,
+      562
+    ],
+    "musholla": [
+      "amenity=place_of_worship",
+      0.9975779594308205,
+      3303
+    ],
+    "grill": [
+      "amenity=restaurant",
+      0.8494623655913979,
+      93
+    ],
+    "horison": [
+      "tourism=hotel",
+      0.9230769230769231,
+      26
+    ],
+    "panin": [
+      "amenity=bank",
+      0.9209039548022598,
+      177
+    ],
+    "amaris": [
+      "tourism=hotel",
+      0.9411764705882353,
+      51
+    ],
+    "smk": [
+      "amenity=school",
+      0.9646753246753247,
+      1925
+    ],
+    "basket": [
+      "leisure=pitch",
+      0.8538812785388128,
+      219
+    ],
+    "klinik": [
+      "amenity=clinic",
+      0.8254475703324808,
+      1564
+    ],
+    "bukopin": [
+      "amenity=bank",
+      0.8732394366197183,
+      71
+    ],
+    "shidiq": [
+      "amenity=place_of_worship",
+      0.85,
+      20
+    ],
+    "farma": [
+      "amenity=pharmacy",
+      0.930379746835443,
+      790
+    ],
+    "rambut": [
+      "shop=hairdresser",
+      0.875,
+      160
+    ],
+    "pengelola": [
+      "office=government",
+      0.8108108108108109,
+      37
+    ],
+    "kebakaran": [
+      "amenity=fire_station",
+      0.9050279329608939,
+      179
+    ],
+    "34": [
+      "amenity=fuel",
+      0.8313725490196079,
+      255
+    ],
+    "kapel": [
+      "amenity=place_of_worship",
+      1.0,
+      45
+    ],
+    "soto": [
+      "amenity=restaurant",
+      0.8809523809523809,
+      462
+    ],
+    "furqon": [
+      "amenity=place_of_worship",
+      0.8585858585858586,
+      198
+    ],
+    "rm": [
+      "amenity=restaurant",
+      0.9515331355093967,
+      1011
+    ],
+    "at": [
+      "amenity=place_of_worship",
+      0.8725701943844493,
+      1389
+    ],
+    "yesus": [
+      "amenity=place_of_worship",
+      0.9154929577464789,
+      71
+    ],
+    "tuhan": [
+      "amenity=place_of_worship",
+      0.9047619047619048,
+      21
+    ],
+    "rs": [
+      "amenity=hospital",
+      0.8877374784110535,
+      579
+    ],
+    "nur": [
+      "amenity=place_of_worship",
+      0.8250388802488335,
+      1286
+    ],
+    "polisi": [
+      "amenity=police",
+      0.8510158013544018,
+      443
+    ],
+    "mujahidin": [
+      "amenity=place_of_worship",
+      0.9230769230769231,
+      338
+    ],
+    "kerja": [
+      "office=government",
+      0.8145161290322581,
+      124
+    ],
+    "sepak": [
+      "leisure=pitch",
+      0.8783783783783784,
+      296
+    ],
+    "suites": [
+      "tourism=hotel",
+      0.8795180722891566,
+      83
+    ],
+    "apotik": [
+      "amenity=pharmacy",
+      0.9343283582089552,
+      335
+    ],
+    "perguruan": [
+      "amenity=school",
+      0.8852459016393442,
+      122
+    ],
+    "mu": [
+      "amenity=place_of_worship",
+      0.8266666666666667,
+      225
+    ],
+    "minin": [
+      "amenity=place_of_worship",
+      0.963855421686747,
+      83
+    ],
+    "posyandu": [
+      "amenity=clinic",
+      0.8807040417209909,
+      1534
+    ],
+    "makan": [
+      "amenity=restaurant",
+      0.8015978695073236,
+      1502
+    ],
+    "bebek": [
+      "amenity=restaurant",
+      0.8763440860215054,
+      186
+    ],
+    "rahman": [
+      "amenity=place_of_worship",
+      0.8461538461538461,
+      364
+    ],
+    "ar": [
+      "amenity=place_of_worship",
+      0.8179749715585893,
+      879
+    ],
+    "huria": [
+      "amenity=place_of_worship",
+      0.9615384615384616,
+      26
+    ],
+    "protestan": [
+      "amenity=place_of_worship",
+      0.967391304347826,
+      92
+    ],
+    "perdagangan": [
+      "office=government",
+      0.8382352941176471,
+      68
+    ],
+    "oyo": [
+      "tourism=hotel",
+      0.8904109589041096,
+      146
+    ],
+    "pku": [
+      "amenity=hospital",
+      0.8125,
+      32
+    ],
+    "apotek": [
+      "amenity=pharmacy",
+      0.9602305475504322,
+      1735
+    ],
+    "hikmah": [
+      "amenity=place_of_worship",
+      0.8587896253602305,
+      1041
+    ],
+    "darussalam": [
+      "amenity=place_of_worship",
+      0.8055555555555556,
+      504
+    ],
+    "pekerjaan": [
+      "office=government",
+      0.95,
+      80
+    ],
+    "permukiman": [
+      "office=government",
+      0.8888888888888888,
+      27
+    ],
+    "transmigrasi": [
+      "office=government",
+      0.9534883720930233,
+      43
+    ],
+    "mur": [
+      "amenity=place_of_worship",
+      0.86,
+      50
+    ],
+    "hypermart": [
+      "shop=supermarket",
+      0.9487179487179487,
+      39
+    ],
+    "prov": [
+      "office=government",
+      0.8640776699029126,
+      103
+    ],
+    "kimia": [
+      "amenity=pharmacy",
+      0.8579088471849866,
+      373
+    ],
+    "electronic": [
+      "shop=electronics",
+      0.88,
+      50
+    ],
+    "urusan": [
+      "office=government",
+      0.9210526315789473,
+      114
+    ],
+    "mukmin": [
+      "amenity=place_of_worship",
+      0.9324324324324325,
+      74
+    ],
+    "volly": [
+      "leisure=pitch",
+      0.8625,
+      80
+    ],
+    "komisi": [
+      "office=government",
+      0.95,
+      40
+    ],
+    "asuransi": [
+      "office=insurance",
+      0.9361702127659575,
+      47
+    ],
+    "pertanahan": [
+      "office=government",
+      0.9479166666666666,
+      96
+    ],
+    "keuangan": [
+      "office=government",
+      0.8817204301075269,
+      93
+    ],
+    "kementrian": [
+      "office=government",
+      0.9142857142857143,
+      70
+    ],
+    "taqwa": [
+      "amenity=place_of_worship",
+      0.9414802065404475,
+      1162
+    ],
+    "perbendaharaan": [
+      "office=government",
+      0.9545454545454546,
+      22
+    ],
+    "restaurant": [
+      "amenity=restaurant",
+      0.8916030534351145,
+      655
+    ],
+    "falaq": [
+      "amenity=place_of_worship",
+      0.84,
+      25
+    ],
+    "kepegawaian": [
+      "office=government",
+      0.9622641509433962,
+      53
+    ],
+    "perkemahan": [
+      "tourism=camp_site",
+      0.8775510204081632,
+      49
+    ],
+    "smkn": [
+      "amenity=school",
+      0.9203539823008849,
+      226
+    ],
+    "44": [
+      "amenity=fuel",
+      0.9149659863945578,
+      294
+    ],
+    "gudeg": [
+      "amenity=restaurant",
+      0.8936170212765957,
+      47
+    ],
+    "mukarromah": [
+      "amenity=place_of_worship",
+      1.0,
+      24
+    ],
+    "muttaqien": [
+      "amenity=place_of_worship",
+      0.8787878787878788,
+      99
+    ],
+    "kcp": [
+      "amenity=bank",
+      0.9261744966442953,
+      149
+    ],
+    "kelenteng": [
+      "amenity=place_of_worship",
+      0.9809523809523809,
+      105
+    ],
+    "ypk": [
+      "amenity=school",
+      0.84,
+      50
+    ],
+    "darun": [
+      "amenity=place_of_worship",
+      0.8260869565217391,
+      23
+    ],
+    "mah": [
+      "amenity=place_of_worship",
+      0.896551724137931,
+      29
+    ],
+    "istiqomah": [
+      "amenity=place_of_worship",
+      0.9113924050632911,
+      395
+    ],
+    "surau": [
+      "amenity=place_of_worship",
+      0.9891891891891892,
+      185
+    ],
+    "satpam": [
+      "office=security",
+      0.8301886792452831,
+      106
+    ],
+    "lap": [
+      "leisure=pitch",
+      0.845360824742268,
+      97
+    ],
+    "gki": [
+      "amenity=place_of_worship",
+      0.9655172413793104,
+      116
+    ],
+    "gkj": [
+      "amenity=place_of_worship",
+      0.9577464788732394,
+      71
+    ],
+    "laundry": [
+      "shop=laundry",
+      0.9560632688927944,
+      569
+    ],
+    "munawwarah": [
+      "amenity=place_of_worship",
+      0.8372093023255814,
+      43
+    ],
+    "kependudukan": [
+      "office=government",
+      0.9324324324324325,
+      74
+    ],
+    "pencatatan": [
+      "office=government",
+      0.9743589743589743,
+      39
+    ],
+    "kristus": [
+      "amenity=place_of_worship",
+      0.9642857142857143,
+      140
+    ],
+    "barber": [
+      "shop=hairdresser",
+      0.8901098901098901,
+      91
+    ],
+    "korean": [
+      "amenity=restaurant",
+      0.8928571428571429,
+      28
+    ],
+    "bbq": [
+      "amenity=restaurant",
+      0.9574468085106383,
+      47
+    ],
+    "musholah": [
+      "amenity=place_of_worship",
+      0.9907407407407407,
+      108
+    ],
+    "muslimin": [
+      "amenity=place_of_worship",
+      0.8397435897435898,
+      156
+    ],
+    "istiqlal": [
+      "amenity=place_of_worship",
+      0.8,
+      30
+    ],
+    "hijrah": [
+      "amenity=place_of_worship",
+      0.8672566371681416,
+      113
+    ],
+    "madrasah": [
+      "amenity=school",
+      0.8678756476683938,
+      386
+    ],
+    "pemadam": [
+      "amenity=fire_station",
+      0.8928571428571429,
+      168
+    ],
+    "pajak": [
+      "office=government",
+      0.8333333333333334,
+      126
+    ],
+    "ampera": [
+      "amenity=restaurant",
+      0.8365384615384616,
+      104
+    ],
+    "mts": [
+      "amenity=school",
+      0.9769820971867008,
+      782
+    ],
+    "lantas": [
+      "amenity=police",
+      0.8888888888888888,
+      27
+    ],
+    "woja": [
+      "amenity=school",
+      0.8918918918918919,
+      37
+    ],
+    "pet": [
+      "shop=pet",
+      0.8947368421052632,
+      76
+    ],
+    "kua": [
+      "office=government",
+      0.8109756097560976,
+      164
+    ],
+    "inpres": [
+      "amenity=school",
+      0.9477756286266924,
+      517
+    ],
+    "kepala": [
+      "office=government",
+      0.882420091324201,
+      876
+    ],
+    "penumpang": [
+      "amenity=ferry_terminal",
+      0.9047619047619048,
+      21
+    ],
+    "jamik": [
+      "amenity=place_of_worship",
+      0.9661016949152542,
+      59
+    ],
+    "gpdi": [
+      "amenity=place_of_worship",
+      0.9795081967213115,
+      244
+    ],
+    "novotel": [
+      "tourism=hotel",
+      0.8928571428571429,
+      28
+    ],
+    "bkkbn": [
+      "office=government",
+      0.8214285714285714,
+      28
+    ],
+    "stm": [
+      "amenity=school",
+      0.9,
+      20
+    ],
+    "sdi": [
+      "amenity=school",
+      0.9784172661870504,
+      139
+    ],
+    "kalurahan": [
+      "office=government",
+      0.9642857142857143,
+      28
+    ],
+    "smpk": [
+      "amenity=school",
+      0.9090909090909091,
+      33
+    ],
+    "kapela": [
+      "amenity=place_of_worship",
+      0.9886363636363636,
+      88
+    ],
+    "sdk": [
+      "amenity=school",
+      0.9259259259259259,
+      81
+    ],
+    "slb": [
+      "amenity=school",
+      0.9657142857142857,
+      175
+    ],
+    "mushalla": [
+      "amenity=place_of_worship",
+      0.9981751824817519,
+      548
+    ],
+    "greja": [
+      "amenity=place_of_worship",
+      1.0,
+      28
+    ],
+    "mutaqin": [
+      "amenity=place_of_worship",
+      0.9655172413793104,
+      87
+    ],
+    "mushala": [
+      "amenity=place_of_worship",
+      0.996415770609319,
+      279
+    ],
+    "pembantu": [
+      "amenity=clinic",
+      0.8835125448028673,
+      558
+    ],
+    "pniel": [
+      "amenity=place_of_worship",
+      0.8214285714285714,
+      28
+    ],
+    "getsemani": [
+      "amenity=place_of_worship",
+      0.9259259259259259,
+      27
+    ],
+    "darusalam": [
+      "amenity=place_of_worship",
+      0.8260869565217391,
+      23
+    ],
+    "mtsn": [
+      "amenity=school",
+      0.912621359223301,
+      103
+    ],
+    "muamalat": [
+      "amenity=bank",
+      0.8207547169811321,
+      106
+    ],
+    "rasul": [
+      "amenity=place_of_worship",
+      0.9523809523809523,
+      21
+    ],
+    "kemah": [
+      "amenity=place_of_worship",
+      0.8157894736842105,
+      38
+    ],
+    "gkii": [
+      "amenity=place_of_worship",
+      0.9855072463768116,
+      69
+    ],
+    "perindustrian": [
+      "office=government",
+      0.9272727272727272,
+      55
+    ],
+    "arrahman": [
+      "amenity=place_of_worship",
+      0.8064516129032258,
+      31
+    ],
+    "yakin": [
+      "amenity=place_of_worship",
+      0.8367346938775511,
+      49
+    ],
+    "baiturrahim": [
+      "amenity=place_of_worship",
+      0.9712230215827338,
+      139
+    ],
+    "dalem": [
+      "amenity=place_of_worship",
+      0.8509316770186336,
+      161
+    ],
+    "kanwil": [
+      "office=government",
+      0.8181818181818182,
+      33
+    ],
+    "perhubungan": [
+      "office=government",
+      0.8682170542635659,
+      129
+    ],
+    "pentakosta": [
+      "amenity=place_of_worship",
+      1.0,
+      29
+    ],
+    "bpkp": [
+      "office=government",
+      0.8571428571428571,
+      21
+    ],
+    "babussalam": [
+      "amenity=place_of_worship",
+      0.85,
+      140
+    ],
+    "vihara": [
+      "amenity=place_of_worship",
+      0.9883177570093458,
+      428
+    ],
+    "kafe": [
+      "amenity=cafe",
+      0.8252427184466019,
+      103
+    ],
+    "betlehem": [
+      "amenity=place_of_worship",
+      0.95,
+      20
+    ],
+    "voly": [
+      "leisure=pitch",
+      0.9130434782608695,
+      23
+    ],
+    "komunikasi": [
+      "office=government",
+      0.8333333333333334,
+      66
+    ],
+    "petrus": [
+      "amenity=place_of_worship",
+      0.8484848484848485,
+      66
+    ],
+    "poliklinik": [
+      "amenity=clinic",
+      0.8125,
+      64
+    ],
+    "kc": [
+      "amenity=bank",
+      0.8913043478260869,
+      46
+    ],
+    "mukminin": [
+      "amenity=place_of_worship",
+      0.9305555555555556,
+      72
+    ],
+    "paud": [
+      "amenity=kindergarten",
+      0.8706800445930881,
+      1794
+    ],
+    "penyuluh": [
+      "office=government",
+      0.9777777777777777,
+      45
+    ],
+    "toyota": [
+      "shop=car",
+      0.8363636363636363,
+      110
+    ],
+    "mercure": [
+      "tourism=hotel",
+      0.96875,
+      32
+    ],
+    "yohanes": [
+      "amenity=place_of_worship",
+      0.8833333333333333,
+      60
+    ],
+    "statistik": [
+      "office=government",
+      0.8955223880597015,
+      67
+    ],
+    "injil": [
+      "amenity=place_of_worship",
+      0.9672131147540983,
+      61
+    ],
+    "jabal": [
+      "amenity=place_of_worship",
+      0.875,
+      136
+    ],
+    "pemerintah": [
+      "office=government",
+      0.8305084745762712,
+      59
+    ],
+    "hyundai": [
+      "shop=car",
+      0.84,
+      25
+    ],
+    "musollah": [
+      "amenity=place_of_worship",
+      1.0,
+      29
+    ],
+    "pesantren": [
+      "amenity=school",
+      0.8421052631578947,
+      608
+    ],
+    "yaqin": [
+      "amenity=place_of_worship",
+      0.8969957081545065,
+      233
+    ],
+    "injili": [
+      "amenity=place_of_worship",
+      0.9705882352941176,
+      34
+    ],
+    "tenaga": [
+      "office=government",
+      0.9367088607594937,
+      79
+    ],
+    "voli": [
+      "leisure=pitch",
+      0.9047619047619048,
+      210
+    ],
+    "atm": [
+      "amenity=atm",
+      0.8861560084328882,
+      1423
+    ],
+    "daihatsu": [
+      "shop=car",
+      0.8769230769230769,
+      65
+    ],
+    "kebudayaan": [
+      "office=government",
+      0.8133333333333334,
+      75
+    ],
+    "baitussalam": [
+      "amenity=place_of_worship",
+      0.9523809523809523,
+      168
+    ],
+    "sate": [
+      "amenity=restaurant",
+      0.8597285067873304,
+      442
+    ],
+    "musala": [
+      "amenity=place_of_worship",
+      1.0,
+      1731
+    ],
+    "mazda": [
+      "shop=car",
+      0.85,
+      20
+    ],
+    "sltp": [
+      "amenity=school",
+      0.9850746268656716,
+      67
+    ],
+    "gsja": [
+      "amenity=place_of_worship",
+      1.0,
+      48
+    ],
+    "impres": [
+      "amenity=school",
+      0.8095238095238095,
+      42
+    ],
+    "gbi": [
+      "amenity=place_of_worship",
+      0.9896373056994818,
+      193
+    ],
+    "poskesdes": [
+      "amenity=clinic",
+      0.8869565217391304,
+      230
+    ],
+    "pekat": [
+      "amenity=school",
+      0.8857142857142857,
+      35
+    ],
+    "bundo": [
+      "amenity=restaurant",
+      0.8431372549019608,
+      51
+    ],
+    "escola": [
+      "amenity=school",
+      0.8666666666666667,
+      90
+    ],
+    "jemaat": [
+      "amenity=place_of_worship",
+      0.978,
+      500
+    ],
+    "mukhlisin": [
+      "amenity=place_of_worship",
+      0.925,
+      80
+    ],
+    "fathul": [
+      "amenity=place_of_worship",
+      0.8888888888888888,
+      27
+    ],
+    "dasar": [
+      "amenity=school",
+      0.8976377952755905,
+      127
+    ],
+    "babul": [
+      "amenity=place_of_worship",
+      0.9463087248322147,
+      149
+    ],
+    "mis": [
+      "amenity=school",
+      0.9629629629629629,
+      54
+    ],
+    "kepolisian": [
+      "amenity=police",
+      0.9186046511627907,
+      86
+    ],
+    "steam": [
+      "amenity=car_wash",
+      0.84,
+      50
+    ],
+    "cuci": [
+      "amenity=car_wash",
+      0.8191489361702128,
+      94
+    ],
+    "pengendalian": [
+      "office=government",
+      1.0,
+      28
+    ],
+    "kebersihan": [
+      "office=government",
+      0.9047619047619048,
+      42
+    ],
+    "seksi": [
+      "office=government",
+      0.9629629629629629,
+      27
+    ],
+    "khusnul": [
+      "amenity=place_of_worship",
+      0.96,
+      25
+    ],
+    "khotimah": [
+      "amenity=place_of_worship",
+      0.8717948717948718,
+      39
+    ],
+    "mushollah": [
+      "amenity=place_of_worship",
+      1.0,
+      229
+    ],
+    "gks": [
+      "amenity=place_of_worship",
+      0.9166666666666666,
+      120
+    ],
+    "hermina": [
+      "amenity=hospital",
+      0.9428571428571428,
+      35
+    ],
+    "khaer": [
+      "amenity=place_of_worship",
+      0.9,
+      20
+    ],
+    "sds": [
+      "amenity=school",
+      0.9916666666666667,
+      120
+    ],
+    "mubin": [
+      "amenity=place_of_worship",
+      0.85,
+      20
+    ],
+    "sdit": [
+      "amenity=school",
+      0.9518072289156626,
+      249
+    ],
+    "baitus": [
+      "amenity=place_of_worship",
+      1.0,
+      62
+    ],
+    "mubarok": [
+      "amenity=place_of_worship",
+      0.8650793650793651,
+      126
+    ],
+    "jamie": [
+      "amenity=place_of_worship",
+      0.9782608695652174,
+      46
+    ],
+    "khoirul": [
+      "amenity=place_of_worship",
+      0.8666666666666667,
+      30
+    ],
+    "nuur": [
+      "amenity=place_of_worship",
+      0.8958333333333334,
+      48
+    ],
+    "polsubsektor": [
+      "amenity=police",
+      1.0,
+      43
+    ],
+    "baiturrahmah": [
+      "amenity=place_of_worship",
+      0.9285714285714286,
+      28
+    ],
+    "pantekosta": [
+      "amenity=place_of_worship",
+      1.0,
+      149
+    ],
+    "syuhada": [
+      "amenity=place_of_worship",
+      0.8951612903225806,
+      124
+    ],
+    "rohmah": [
+      "amenity=place_of_worship",
+      0.8354430379746836,
+      79
+    ],
+    "baiturahman": [
+      "amenity=place_of_worship",
+      1.0,
+      47
+    ],
+    "muhsinin": [
+      "amenity=place_of_worship",
+      0.8333333333333334,
+      24
+    ],
+    "karim": [
+      "amenity=place_of_worship",
+      0.8125,
+      48
+    ],
+    "ketahanan": [
+      "office=government",
+      0.9615384615384616,
+      52
+    ],
+    "pangan": [
+      "office=government",
+      0.8723404255319149,
+      94
+    ],
+    "strada": [
+      "amenity=school",
+      0.8571428571428571,
+      21
+    ],
+    "sekertariat": [
+      "office=government",
+      0.9213483146067416,
+      89
+    ],
+    "ikhlash": [
+      "amenity=place_of_worship",
+      0.9117647058823529,
+      34
+    ],
+    "smu": [
+      "amenity=school",
+      0.9512195121951219,
+      41
+    ],
+    "rohman": [
+      "amenity=place_of_worship",
+      0.9174757281553398,
+      206
+    ],
+    "gpib": [
+      "amenity=place_of_worship",
+      0.9537037037037037,
+      108
+    ],
+    "jamiatul": [
+      "amenity=place_of_worship",
+      0.9333333333333333,
+      45
+    ],
+    "ibadah": [
+      "amenity=place_of_worship",
+      0.9787234042553191,
+      47
+    ],
+    "bidang": [
+      "office=government",
+      0.96,
+      25
+    ],
+    "quba": [
+      "amenity=place_of_worship",
+      0.9736842105263158,
+      38
+    ],
+    "pertamanan": [
+      "office=government",
+      0.9545454545454546,
+      22
+    ],
+    "perlindungan": [
+      "office=government",
+      0.9047619047619048,
+      42
+    ],
+    "polres": [
+      "amenity=police",
+      0.873015873015873,
+      252
+    ],
+    "nurussalam": [
+      "amenity=place_of_worship",
+      0.8666666666666667,
+      45
+    ],
+    "wong": [
+      "amenity=restaurant",
+      0.8269230769230769,
+      52
+    ],
+    "abrar": [
+      "amenity=place_of_worship",
+      0.90625,
+      32
+    ],
+    "paroki": [
+      "amenity=place_of_worship",
+      0.9264705882352942,
+      68
+    ],
+    "taubah": [
+      "amenity=place_of_worship",
+      0.9578313253012049,
+      166
+    ],
+    "munawaroh": [
+      "amenity=place_of_worship",
+      0.9629629629629629,
+      54
+    ],
+    "rahim": [
+      "amenity=place_of_worship",
+      0.9047619047619048,
+      42
+    ],
+    "pengujian": [
+      "office=government",
+      0.9565217391304348,
+      23
+    ],
+    "karantina": [
+      "office=government",
+      0.9375,
+      32
+    ],
+    "abror": [
+      "amenity=place_of_worship",
+      0.8717948717948718,
+      78
+    ],
+    "anshor": [
+      "amenity=place_of_worship",
+      0.8333333333333334,
+      24
+    ],
+    "bahri": [
+      "amenity=place_of_worship",
+      0.8,
+      20
+    ],
+    "bea": [
+      "office=government",
+      0.8269230769230769,
+      52
+    ],
+    "cukai": [
+      "office=government",
+      0.8627450980392157,
+      51
+    ],
+    "smpit": [
+      "amenity=school",
+      0.98,
+      100
+    ],
+    "maghfirah": [
+      "amenity=place_of_worship",
+      0.9,
+      20
+    ],
+    "perempuan": [
+      "office=government",
+      0.8333333333333334,
+      48
+    ],
+    "baitut": [
+      "amenity=place_of_worship",
+      1.0,
+      28
+    ],
+    "barakah": [
+      "amenity=place_of_worship",
+      0.9047619047619048,
+      21
+    ],
+    "kpu": [
+      "office=government",
+      0.8823529411764706,
+      51
+    ],
+    "perusahaan": [
+      "office=company",
+      0.9130434782608695,
+      253
+    ],
+    "nissan": [
+      "shop=car",
+      0.8214285714285714,
+      28
+    ],
+    "ketujuh": [
+      "amenity=place_of_worship",
+      1.0,
+      30
+    ],
+    "atul": [
+      "amenity=place_of_worship",
+      0.9428571428571428,
+      35
+    ],
+    "wihara": [
+      "amenity=place_of_worship",
+      0.9642857142857143,
+      28
+    ],
+    "muqorrobin": [
+      "amenity=place_of_worship",
+      0.9375,
+      32
+    ],
+    "sion": [
+      "amenity=place_of_worship",
+      0.8421052631578947,
+      57
+    ],
+    "ittihad": [
+      "amenity=place_of_worship",
+      0.84375,
+      64
+    ],
+    "sholihin": [
+      "amenity=place_of_worship",
+      0.9014084507042254,
+      71
+    ],
+    "gkpi": [
+      "amenity=place_of_worship",
+      0.9696969696969697,
+      33
+    ],
+    "karmel": [
+      "amenity=place_of_worship",
+      0.8,
+      25
+    ],
+    "catatan": [
+      "office=government",
+      0.9090909090909091,
+      33
+    ],
+    "puskesdes": [
+      "amenity=clinic",
+      0.803921568627451,
+      51
+    ],
+    "manggelewa": [
+      "amenity=school",
+      0.88,
+      25
+    ],
+    "pecel": [
+      "amenity=restaurant",
+      0.8771929824561403,
+      228
+    ],
+    "florist": [
+      "shop=florist",
+      0.8955223880597015,
+      67
+    ],
+    "ibtidaiyah": [
+      "amenity=school",
+      0.9594594594594594,
+      74
+    ],
+    "bethany": [
+      "amenity=place_of_worship",
+      0.9130434782608695,
+      23
+    ],
+    "mukaromah": [
+      "amenity=place_of_worship",
+      0.8,
+      20
+    ],
+    "jagat": [
+      "amenity=place_of_worship",
+      0.8636363636363636,
+      22
+    ],
+    "allah": [
+      "amenity=place_of_worship",
+      0.9818181818181818,
+      55
+    ],
+    "sidang": [
+      "amenity=place_of_worship",
+      0.9310344827586207,
+      58
+    ],
+    "qomar": [
+      "amenity=place_of_worship",
+      0.8214285714285714,
+      28
+    ],
+    "ponpes": [
+      "amenity=school",
+      0.8772727272727273,
+      220
+    ],
+    "bpn": [
+      "office=government",
+      0.8421052631578947,
+      57
+    ],
+    "pemakaman": [
+      "amenity=grave_yard",
+      0.8369565217391305,
+      92
+    ],
+    "amaliyah": [
+      "amenity=place_of_worship",
+      0.8518518518518519,
+      27
+    ],
+    "almasih": [
+      "amenity=place_of_worship",
+      1.0,
+      26
+    ],
+    "aston": [
+      "tourism=hotel",
+      0.8958333333333334,
+      48
+    ],
+    "waqaf": [
+      "amenity=place_of_worship",
+      1.0,
+      26
+    ],
+    "musolla": [
+      "amenity=place_of_worship",
+      1.0,
+      41
+    ],
+    "baiturrohim": [
+      "amenity=place_of_worship",
+      0.979381443298969,
+      97
+    ],
+    "ikhwan": [
+      "amenity=place_of_worship",
+      0.8016528925619835,
+      121
+    ],
+    "atr": [
+      "office=government",
+      0.9166666666666666,
+      24
+    ],
+    "modal": [
+      "office=government",
+      0.9512195121951219,
+      41
+    ],
+    "penanaman": [
+      "office=government",
+      0.9761904761904762,
+      42
+    ],
+    "izzah": [
+      "amenity=place_of_worship",
+      0.8,
+      30
+    ],
+    "majid": [
+      "amenity=place_of_worship",
+      0.9545454545454546,
+      66
+    ],
+    "wakaf": [
+      "amenity=place_of_worship",
+      0.9230769230769231,
+      26
+    ],
+    "badar": [
+      "amenity=place_of_worship",
+      0.8275862068965517,
+      29
+    ],
+    "ruf": [
+      "amenity=place_of_worship",
+      0.9375,
+      32
+    ],
+    "pmi": [
+      "amenity=social_facility",
+      0.885483870967742,
+      620
+    ],
+    "baitun": [
+      "amenity=place_of_worship",
+      0.9285714285714286,
+      28
+    ],
+    "reddoorz": [
+      "tourism=hotel",
+      0.8571428571428571,
+      84
+    ],
+    "inspektorat": [
+      "office=government",
+      0.9142857142857143,
+      70
+    ],
+    "satlantas": [
+      "amenity=police",
+      0.9655172413793104,
+      29
+    ],
+    "annur": [
+      "amenity=place_of_worship",
+      0.8,
+      65
+    ],
+    "holland": [
+      "shop=bakery",
+      0.9343065693430657,
+      137
+    ],
+    "mubarokah": [
+      "amenity=place_of_worship",
+      0.9361702127659575,
+      47
+    ],
+    "anshar": [
+      "amenity=place_of_worship",
+      0.9333333333333333,
+      30
+    ],
+    "mie": [
+      "amenity=restaurant",
+      0.8766519823788547,
+      908
+    ],
+    "belhotel": [
+      "tourism=hotel",
+      1.0,
+      20
+    ],
+    "swiss": [
+      "tourism=hotel",
+      0.8793103448275862,
+      58
+    ],
+    "nurus": [
+      "amenity=place_of_worship",
+      0.8571428571428571,
+      21
+    ],
+    "rsia": [
+      "amenity=hospital",
+      0.948051948051948,
+      77
+    ],
+    "nasi": [
+      "amenity=restaurant",
+      0.8337950138504155,
+      722
+    ],
+    "muslimun": [
+      "amenity=place_of_worship",
+      0.8,
+      20
+    ],
+    "iia": [
+      "amenity=prison",
+      0.95,
+      20
+    ],
+    "sabilillah": [
+      "amenity=place_of_worship",
+      0.8709677419354839,
+      31
+    ],
+    "mosque": [
+      "amenity=place_of_worship",
+      0.9482758620689655,
+      58
+    ],
+    "haq": [
+      "amenity=place_of_worship",
+      0.8977272727272727,
+      88
+    ],
+    "aqsha": [
+      "amenity=place_of_worship",
+      1.0,
+      21
+    ],
+    "muhtadin": [
+      "amenity=place_of_worship",
+      0.8648648648648649,
+      74
+    ],
+    "mabrur": [
+      "amenity=place_of_worship",
+      0.9259259259259259,
+      27
+    ],
+    "starbucks": [
+      "amenity=cafe",
+      0.9785407725321889,
+      233
+    ],
+    "nw": [
+      "amenity=school",
+      0.9210526315789473,
+      76
+    ],
+    "pangkas": [
+      "shop=hairdresser",
+      0.8888888888888888,
+      117
+    ],
+    "campo": [
+      "leisure=pitch",
+      0.9420289855072463,
+      69
+    ],
+    "futebol": [
+      "leisure=pitch",
+      0.9655172413793104,
+      29
+    ],
+    "primaria": [
+      "amenity=school",
+      0.9,
+      20
+    ],
+    "sede": [
+      "office=government",
+      0.8514851485148515,
+      101
+    ],
+    "police": [
+      "amenity=police",
+      0.868421052631579,
+      38
+    ],
+    "igreja": [
+      "amenity=place_of_worship",
+      1.0,
+      41
+    ],
+    "drg": [
+      "amenity=dentist",
+      0.8,
+      165
+    ],
+    "sa\u00fade": [
+      "amenity=hospital",
+      0.8153846153846154,
+      65
+    ],
+    "sabilul": [
+      "amenity=place_of_worship",
+      0.8356164383561644,
+      73
+    ],
+    "polo": [
+      "shop=clothes",
+      0.8095238095238095,
+      21
+    ],
+    "restaurante": [
+      "amenity=restaurant",
+      0.9230769230769231,
+      26
+    ],
+    "tuku": [
+      "amenity=cafe",
+      0.9259259259259259,
+      27
+    ],
+    "saung": [
+      "amenity=restaurant",
+      0.8266666666666667,
+      75
+    ],
+    "ebc": [
+      "amenity=school",
+      0.9761904761904762,
+      42
+    ],
+    "54": [
+      "amenity=fuel",
+      0.88,
+      200
+    ],
+    "maybank": [
+      "amenity=bank",
+      0.8076923076923077,
+      130
+    ],
+    "wc": [
+      "amenity=toilets",
+      0.8809523809523809,
+      42
+    ],
+    "senhora": [
+      "amenity=place_of_worship",
+      0.8571428571428571,
+      21
+    ],
+    "nossa": [
+      "amenity=place_of_worship",
+      0.8571428571428571,
+      21
+    ],
+    "politik": [
+      "office=government",
+      0.8064516129032258,
+      31
+    ],
+    "bpr": [
+      "amenity=bank",
+      0.9801324503311258,
+      151
+    ],
+    "satap": [
+      "amenity=school",
+      0.9859154929577465,
+      71
+    ],
+    "betawi": [
+      "amenity=restaurant",
+      0.8095238095238095,
+      42
+    ],
+    "sop": [
+      "amenity=restaurant",
+      0.865546218487395,
+      119
+    ],
+    "iga": [
+      "amenity=restaurant",
+      0.8717948717948718,
+      39
+    ],
+    "fashion": [
+      "shop=clothes",
+      0.8188976377952756,
+      127
+    ],
+    "rsu": [
+      "amenity=hospital",
+      0.9230769230769231,
+      104
+    ],
+    "tsanawiyah": [
+      "amenity=school",
+      1.0,
+      42
+    ],
+    "kenangan": [
+      "amenity=cafe",
+      0.8632478632478633,
+      117
+    ],
+    "warkop": [
+      "amenity=cafe",
+      0.8233333333333334,
+      600
+    ],
+    "lawson": [
+      "shop=convenience",
+      0.9142857142857143,
+      70
+    ],
+    "tabernakel": [
+      "amenity=place_of_worship",
+      0.9333333333333333,
+      30
+    ],
+    "mayapada": [
+      "amenity=bank",
+      0.8148148148148148,
+      54
+    ],
+    "volley": [
+      "leisure=pitch",
+      0.8787878787878788,
+      33
+    ],
+    "khair": [
+      "amenity=place_of_worship",
+      0.9,
+      60
+    ],
+    "fattah": [
+      "amenity=place_of_worship",
+      0.8021978021978022,
+      91
+    ],
+    "puseh": [
+      "amenity=place_of_worship",
+      1.0,
+      56
+    ],
+    "isuzu": [
+      "shop=car",
+      0.8333333333333334,
+      24
+    ],
+    "stasi": [
+      "amenity=place_of_worship",
+      1.0,
+      83
+    ],
+    "btpn": [
+      "amenity=bank",
+      0.975609756097561,
+      82
+    ],
+    "lesehan": [
+      "amenity=restaurant",
+      0.8615384615384616,
+      130
+    ],
+    "empal": [
+      "amenity=restaurant",
+      0.9615384615384616,
+      26
+    ],
+    "ldii": [
+      "amenity=place_of_worship",
+      0.9605263157894737,
+      152
+    ],
+    "hsbc": [
+      "amenity=bank",
+      0.9411764705882353,
+      34
+    ],
+    "rutan": [
+      "amenity=prison",
+      0.926829268292683,
+      41
+    ],
+    "penyuluhan": [
+      "office=government",
+      0.8769230769230769,
+      65
+    ],
+    "bkb": [
+      "amenity=kindergarten",
+      0.9661016949152542,
+      59
+    ],
+    "damkar": [
+      "amenity=fire_station",
+      0.9047619047619048,
+      42
+    ],
+    "zaitun": [
+      "amenity=place_of_worship",
+      0.8157894736842105,
+      38
+    ],
+    "neg": [
+      "amenity=school",
+      1.0,
+      20
+    ],
+    "chinese": [
+      "amenity=restaurant",
+      0.8297872340425532,
+      47
+    ],
+    "pemberdayaan": [
+      "office=government",
+      0.9285714285714286,
+      70
+    ],
+    "kppn": [
+      "office=government",
+      0.8695652173913043,
+      23
+    ],
+    "uduk": [
+      "amenity=restaurant",
+      0.9278350515463918,
+      97
+    ],
+    "sushi": [
+      "amenity=restaurant",
+      0.9754098360655737,
+      122
+    ],
+    "cobek": [
+      "amenity=restaurant",
+      1.0,
+      20
+    ],
+    "penyet": [
+      "amenity=restaurant",
+      0.8910891089108911,
+      101
+    ],
+    "rahmatullah": [
+      "amenity=place_of_worship",
+      0.9,
+      20
+    ],
+    "inp": [
+      "amenity=school",
+      0.9545454545454546,
+      22
+    ],
+    "ocbc": [
+      "amenity=bank",
+      0.8777777777777778,
+      90
+    ],
+    "uob": [
+      "amenity=bank",
+      0.9393939393939394,
+      66
+    ],
+    "coto": [
+      "amenity=restaurant",
+      0.8676470588235294,
+      68
+    ],
+    "tiki": [
+      "amenity=post_office",
+      0.8181818181818182,
+      66
+    ],
+    "bakmi": [
+      "amenity=restaurant",
+      0.9425287356321839,
+      174
+    ],
+    "fore": [
+      "amenity=cafe",
+      0.9705882352941176,
+      34
+    ],
+    "unggulan": [
+      "amenity=school",
+      0.8918918918918919,
+      37
+    ],
+    "biasa": [
+      "amenity=school",
+      0.8076923076923077,
+      26
+    ],
+    "pangsit": [
+      "amenity=restaurant",
+      0.8255813953488372,
+      86
+    ],
+    "watul": [
+      "amenity=place_of_worship",
+      0.8095238095238095,
+      21
+    ],
+    "century": [
+      "amenity=pharmacy",
+      0.8727272727272727,
+      55
+    ],
+    "favehotel": [
+      "tourism=hotel",
+      0.9583333333333334,
+      24
+    ],
+    "mustaqim": [
+      "amenity=place_of_worship",
+      0.8837209302325582,
+      86
+    ],
+    "warteg": [
+      "amenity=restaurant",
+      0.92,
+      175
+    ],
+    "roudhotul": [
+      "amenity=place_of_worship",
+      0.8809523809523809,
+      42
+    ],
+    "hostel": [
+      "tourism=hostel",
+      0.8176795580110497,
+      181
+    ],
+    "penataran": [
+      "amenity=place_of_worship",
+      0.9285714285714286,
+      42
+    ],
+    "coffe": [
+      "amenity=cafe",
+      0.8205128205128205,
+      117
+    ],
+    "suki": [
+      "amenity=restaurant",
+      0.9545454545454546,
+      22
+    ],
+    "berencana": [
+      "office=government",
+      0.9459459459459459,
+      37
+    ],
+    "penduduk": [
+      "office=government",
+      0.9230769230769231,
+      26
+    ],
+    "yppk": [
+      "amenity=school",
+      0.9393939393939394,
+      33
+    ],
+    "baiturrohman": [
+      "amenity=place_of_worship",
+      0.9803921568627451,
+      153
+    ],
+    "jne": [
+      "amenity=post_office",
+      0.8074074074074075,
+      135
+    ],
+    "kepiting": [
+      "amenity=restaurant",
+      0.8695652173913043,
+      23
+    ],
+    "mitsubishi": [
+      "shop=car",
+      0.8448275862068966,
+      58
+    ],
+    "pengawasan": [
+      "office=government",
+      0.9629629629629629,
+      27
+    ],
+    "elementary": [
+      "amenity=school",
+      0.9523809523809523,
+      21
+    ],
+    "kanisius": [
+      "amenity=school",
+      0.8125,
+      48
+    ],
+    "otoritas": [
+      "office=government",
+      0.8846153846153846,
+      26
+    ],
+    "sinarmas": [
+      "amenity=bank",
+      0.8266666666666667,
+      75
+    ],
+    "wash": [
+      "amenity=car_wash",
+      0.8633540372670807,
+      161
+    ],
+    "nurut": [
+      "amenity=place_of_worship",
+      0.9,
+      30
+    ],
+    "khoirot": [
+      "amenity=place_of_worship",
+      0.896551724137931,
+      29
+    ],
+    "langgar": [
+      "amenity=place_of_worship",
+      0.9952153110047847,
+      627
+    ],
+    "klenteng": [
+      "amenity=place_of_worship",
+      0.9652173913043478,
+      115
+    ],
+    "aset": [
+      "office=government",
+      0.9130434782608695,
+      23
+    ],
+    "baso": [
+      "amenity=restaurant",
+      0.8461538461538461,
+      78
+    ],
+    "meunasah": [
+      "amenity=place_of_worship",
+      0.8701298701298701,
+      77
+    ],
+    "dental": [
+      "amenity=dentist",
+      0.865546218487395,
+      119
+    ],
+    "kuring": [
+      "amenity=restaurant",
+      0.9047619047619048,
+      21
+    ],
+    "guppi": [
+      "amenity=school",
+      0.9642857142857143,
+      28
+    ],
+    "takengon": [
+      "amenity=school",
+      0.9,
+      20
+    ],
+    "k24": [
+      "amenity=pharmacy",
+      0.975609756097561,
+      41
+    ],
+    "fastabiqul": [
+      "amenity=place_of_worship",
+      0.8709677419354839,
+      31
+    ],
+    "smps": [
+      "amenity=school",
+      0.9914529914529915,
+      117
+    ],
+    "ddi": [
+      "amenity=school",
+      0.8148148148148148,
+      27
+    ],
+    "kambing": [
+      "amenity=restaurant",
+      0.8041237113402062,
+      97
+    ],
+    "minimart": [
+      "shop=convenience",
+      0.8717948717948718,
+      39
+    ],
+    "keuchik": [
+      "office=government",
+      0.9210526315789473,
+      38
+    ],
+    "002": [
+      "amenity=school",
+      0.8208955223880597,
+      67
+    ],
+    "musalla": [
+      "amenity=place_of_worship",
+      0.9583333333333334,
+      24
+    ],
+    "faculty": [
+      "amenity=university",
+      0.8,
+      20
+    ],
+    "rohim": [
+      "amenity=place_of_worship",
+      0.8333333333333334,
+      30
+    ],
+    "sheraton": [
+      "tourism=hotel",
+      0.9,
+      20
+    ],
+    "wiyono": [
+      "amenity=refugee_housing",
+      0.9583333333333334,
+      24
+    ],
+    "ghofur": [
+      "amenity=place_of_worship",
+      1.0,
+      20
+    ],
+    "tps": [
+      "amenity=public_building",
+      0.85,
+      20
+    ],
+    "pabuaran": [
+      "amenity=school",
+      0.8095238095238095,
+      21
+    ],
+    "mujahiddin": [
+      "amenity=place_of_worship",
+      0.8181818181818182,
+      22
+    ],
+    "prodia": [
+      "amenity=clinic",
+      0.95,
+      20
+    ],
+    "gbkp": [
+      "amenity=place_of_worship",
+      1.0,
+      32
+    ],
+    "near": [
+      "tourism=hotel",
+      0.8076923076923077,
+      26
+    ],
+    "spesial": [
+      "amenity=restaurant",
+      0.8222222222222222,
+      45
+    ],
+    "waqof": [
+      "amenity=place_of_worship",
+      1.0,
+      40
+    ],
+    "fallah": [
+      "amenity=place_of_worship",
+      0.9464285714285714,
+      56
+    ],
+    "ramen": [
+      "amenity=restaurant",
+      0.9634146341463414,
+      82
+    ],
+    "cagar": [
+      "leisure=nature_reserve",
+      0.8225806451612904,
+      62
+    ],
+    "009": [
+      "amenity=school",
+      0.8857142857142857,
+      35
+    ],
+    "pepito": [
+      "shop=supermarket",
+      0.8260869565217391,
+      23
+    ],
+    "smak": [
+      "amenity=school",
+      0.8695652173913043,
+      23
+    ],
+    "domino": [
+      "amenity=fast_food",
+      0.9090909090909091,
+      55
+    ],
+    "toilet": [
+      "amenity=toilets",
+      0.9572649572649573,
+      117
+    ],
+    "exchange": [
+      "amenity=bureau_de_change",
+      0.8095238095238095,
+      21
+    ],
+    "iklas": [
+      "amenity=place_of_worship",
+      1.0,
+      25
+    ],
+    "delivery": [
+      "amenity=fast_food",
+      0.8285714285714286,
+      35
+    ],
+    "sambel": [
+      "amenity=restaurant",
+      0.9459459459459459,
+      37
+    ],
+    "pharmacy": [
+      "amenity=pharmacy",
+      1.0,
+      30
+    ],
+    "651": [
+      "amenity=fuel",
+      0.9545454545454546,
+      22
+    ],
+    "barbershop": [
+      "shop=hairdresser",
+      0.9685534591194969,
+      159
+    ],
+    "guling": [
+      "amenity=restaurant",
+      0.8367346938775511,
+      49
+    ],
+    "babi": [
+      "amenity=restaurant",
+      0.925531914893617,
+      94
+    ],
+    "darut": [
+      "amenity=place_of_worship",
+      0.875,
+      24
+    ],
+    "008": [
+      "amenity=school",
+      0.8484848484848485,
+      33
+    ],
+    "pertashop": [
+      "amenity=fuel",
+      0.9964028776978417,
+      278
+    ],
+    "erafone": [
+      "shop=mobile_phone",
+      0.8928571428571429,
+      28
+    ],
+    "furniture": [
+      "shop=furniture",
+      0.8282828282828283,
+      99
+    ],
+    "phone": [
+      "shop=mobile_phone",
+      0.813953488372093,
+      43
+    ],
+    "masakan": [
+      "amenity=restaurant",
+      0.9119496855345912,
+      159
+    ],
+    "555": [
+      "amenity=fuel",
+      0.8857142857142857,
+      35
+    ],
+    "photocopy": [
+      "shop=copyshop",
+      0.85,
+      20
+    ],
+    "gke": [
+      "amenity=place_of_worship",
+      0.96875,
+      96
+    ],
+    "busana": [
+      "shop=clothes",
+      0.813953488372093,
+      43
+    ],
+    "merajan": [
+      "amenity=place_of_worship",
+      1.0,
+      40
+    ],
+    "rawon": [
+      "amenity=restaurant",
+      0.8181818181818182,
+      22
+    ],
+    "suite": [
+      "tourism=hotel",
+      0.9,
+      30
+    ],
+    "musola": [
+      "amenity=place_of_worship",
+      1.0,
+      52
+    ],
+    "cucian": [
+      "amenity=car_wash",
+      0.9,
+      20
+    ],
+    "mda": [
+      "amenity=school",
+      0.8,
+      20
+    ],
+    "lele": [
+      "amenity=restaurant",
+      0.8523489932885906,
+      149
+    ],
+    "pemilihan": [
+      "office=government",
+      0.9714285714285714,
+      35
+    ],
+    "masjd": [
+      "amenity=place_of_worship",
+      1.0,
+      24
+    ],
+    "steakhouse": [
+      "amenity=restaurant",
+      1.0,
+      21
+    ],
+    "bak": [
+      "amenity=drinking_water",
+      0.8363636363636363,
+      55
+    ],
+    "miftakhul": [
+      "amenity=place_of_worship",
+      0.927536231884058,
+      69
+    ],
+    "cendekia": [
+      "amenity=school",
+      0.8103448275862069,
+      58
+    ],
+    "familymart": [
+      "shop=convenience",
+      0.9436619718309859,
+      71
+    ],
+    "nisp": [
+      "amenity=bank",
+      0.8571428571428571,
+      56
+    ],
+    "meubel": [
+      "shop=furniture",
+      0.8088235294117647,
+      68
+    ],
+    "pedas": [
+      "amenity=restaurant",
+      0.8888888888888888,
+      27
+    ],
+    "kung": [
+      "amenity=place_of_worship",
+      0.9285714285714286,
+      28
+    ],
+    "pertamini": [
+      "amenity=fuel",
+      0.9880952380952381,
+      84
+    ],
+    "kalbar": [
+      "amenity=bank",
+      0.8260869565217391,
+      23
+    ],
+    "filadelfia": [
+      "amenity=place_of_worship",
+      0.8235294117647058,
+      34
+    ],
+    "richeese": [
+      "amenity=fast_food",
+      0.881578947368421,
+      76
+    ],
+    "boarding": [
+      "amenity=school",
+      0.9104477611940298,
+      67
+    ],
+    "m2": [
+      "emergency=fire_hydrant",
+      0.9595959595959596,
+      99
+    ],
+    "print": [
+      "shop=copyshop",
+      0.8235294117647058,
+      51
+    ],
+    "ainul": [
+      "amenity=place_of_worship",
+      0.8636363636363636,
+      22
+    ],
+    "tahfidz": [
+      "amenity=school",
+      0.825,
+      40
+    ],
+    "jowo": [
+      "amenity=restaurant",
+      0.8484848484848485,
+      33
+    ],
+    "burjo": [
+      "amenity=restaurant",
+      0.8125,
+      32
+    ],
+    "hijab": [
+      "shop=clothes",
+      0.875,
+      24
+    ],
+    "bakmie": [
+      "amenity=restaurant",
+      0.9333333333333333,
+      30
+    ],
+    "nasgor": [
+      "amenity=restaurant",
+      0.9130434782608695,
+      23
+    ],
+    "camping": [
+      "tourism=camp_site",
+      0.9,
+      40
+    ],
+    "used": [
+      "shop=car",
+      0.9583333333333334,
+      24
+    ],
+    "cars": [
+      "shop=car",
+      0.9565217391304348,
+      23
+    ],
+    "gepuk": [
+      "amenity=restaurant",
+      0.96,
+      25
+    ],
+    "betutu": [
+      "amenity=restaurant",
+      0.95,
+      20
+    ],
+    "bean": [
+      "amenity=cafe",
+      0.9166666666666666,
+      60
+    ],
+    "yomart": [
+      "shop=convenience",
+      0.8333333333333334,
+      54
+    ],
+    "wuling": [
+      "shop=car",
+      0.8928571428571429,
+      28
+    ],
+    "gacoan": [
+      "amenity=restaurant",
+      0.9397590361445783,
+      83
+    ],
+    "kiong": [
+      "amenity=place_of_worship",
+      0.9642857142857143,
+      28
+    ],
+    "musolah": [
+      "amenity=place_of_worship",
+      1.0,
+      33
+    ],
+    "penyetan": [
+      "amenity=restaurant",
+      0.8636363636363636,
+      22
+    ],
+    "fave": [
+      "tourism=hotel",
+      0.9,
+      20
+    ],
+    "klontong": [
+      "shop=kiosk",
+      0.9,
+      20
+    ],
+    "capela": [
+      "amenity=place_of_worship",
+      0.9166666666666666,
+      36
+    ],
+    "ebf": [
+      "amenity=school",
+      0.9818181818181818,
+      55
+    ],
+    "pindang": [
+      "amenity=restaurant",
+      0.918918918918919,
+      37
+    ],
+    "tiket": [
+      "shop=ticket",
+      0.88,
+      25
+    ],
+    "salero": [
+      "amenity=restaurant",
+      0.9318181818181818,
+      44
+    ],
+    "vegan": [
+      "amenity=restaurant",
+      0.8,
+      30
+    ],
+    "gmist": [
+      "amenity=place_of_worship",
+      1.0,
+      26
+    ],
+    "574": [
+      "amenity=fuel",
+      1.0,
+      33
+    ],
+    "manusia": [
+      "office=government",
+      0.8333333333333334,
+      24
+    ],
+    "ang": [
+      "tourism=guest_house",
+      0.8157894736842105,
+      38
+    ],
+    "kwan": [
+      "amenity=place_of_worship",
+      0.88,
+      25
+    ],
+    "dapoer": [
+      "amenity=restaurant",
+      0.8771929824561403,
+      57
+    ],
+    "pawon": [
+      "amenity=restaurant",
+      0.825,
+      40
+    ],
+    "petshop": [
+      "shop=pet",
+      0.9814814814814815,
+      54
+    ],
+    "capital": [
+      "amenity=bank",
+      0.8636363636363636,
+      44
+    ],
+    "wathoniyah": [
+      "amenity=school",
+      0.8,
+      25
+    ],
+    "indian": [
+      "amenity=restaurant",
+      0.9,
+      20
+    ],
+    "select": [
+      "shop=convenience",
+      0.9746835443037974,
+      79
+    ],
+    "smas": [
+      "amenity=school",
+      0.9856115107913669,
+      139
+    ],
+    "smks": [
+      "amenity=school",
+      1.0,
+      281
+    ],
+    "pempek": [
+      "amenity=restaurant",
+      0.8294117647058824,
+      170
+    ],
+    "solaria": [
+      "amenity=restaurant",
+      1.0,
+      63
+    ],
+    "janji": [
+      "amenity=cafe",
+      0.8333333333333334,
+      60
+    ],
+    "jkt": [
+      "amenity=fuel",
+      0.9166666666666666,
+      36
+    ],
+    "tomoro": [
+      "amenity=cafe",
+      0.9787234042553191,
+      47
+    ],
+    "pizzeria": [
+      "amenity=restaurant",
+      0.8095238095238095,
+      21
+    ],
+    "trust": [
+      "amenity=bank",
+      0.8,
+      20
+    ],
+    "lalapan": [
+      "amenity=restaurant",
+      0.875,
+      32
+    ],
+    "jasinga": [
+      "amenity=school",
+      0.8,
+      20
+    ],
+    "parcel": [
+      "amenity=post_office",
+      0.9285714285714286,
+      28
+    ],
+    "selera": [
+      "amenity=restaurant",
+      0.8292682926829268,
+      41
+    ],
+    "uppd": [
+      "office=government",
+      1.0,
+      20
+    ],
+    "penataan": [
+      "office=government",
+      0.9166666666666666,
+      24
+    ],
+    "gadai": [
+      "shop=pawnbroker",
+      0.8928571428571429,
+      28
+    ],
+    "guardian": [
+      "amenity=pharmacy",
+      0.9444444444444444,
+      54
+    ],
+    "pemaksan": [
+      "amenity=place_of_worship",
+      0.95,
+      20
+    ],
+    "aldeia": [
+      "office=government",
+      0.8666666666666667,
+      30
+    ],
+    "udik": [
+      "amenity=school",
+      0.8333333333333334,
+      30
+    ],
+    "dkm": [
+      "amenity=place_of_worship",
+      0.9814814814814815,
+      54
+    ],
+    "kremes": [
+      "amenity=restaurant",
+      0.9565217391304348,
+      23
+    ],
+    "pasek": [
+      "amenity=place_of_worship",
+      0.967741935483871,
+      31
+    ],
+    "vegetarian": [
+      "amenity=restaurant",
+      0.9347826086956522,
+      46
+    ],
+    "hole": [
+      "leisure=pitch",
+      0.9069767441860465,
+      43
+    ],
+    "par": [
+      "leisure=pitch",
+      0.9285714285714286,
+      42
+    ],
+    "502": [
+      "amenity=fuel",
+      0.9523809523809523,
+      21
+    ],
+    "tei": [
+      "amenity=restaurant",
+      0.9629629629629629,
+      27
+    ],
+    "viewpoint": [
+      "tourism=viewpoint",
+      0.9222222222222223,
+      90
+    ],
+    "gmibm": [
+      "amenity=place_of_worship",
+      0.9565217391304348,
+      23
+    ],
+    "mukomuko": [
+      "amenity=school",
+      0.9230769230769231,
+      26
+    ],
+    "kapau": [
+      "amenity=restaurant",
+      0.9,
+      40
+    ],
+    "pab": [
+      "amenity=drinking_water",
+      0.9032258064516129,
+      31
+    ],
+    "refill": [
+      "amenity=drinking_water",
+      0.9841269841269841,
+      63
+    ],
+    "ksr": [
+      "amenity=social_facility",
+      0.9176470588235294,
+      85
+    ],
+    "ack": [
+      "amenity=fast_food",
+      0.85,
+      20
+    ],
+    "bfc": [
+      "amenity=fast_food",
+      0.8,
+      20
+    ],
+    "ampana": [
+      "amenity=school",
+      0.9130434782608695,
+      23
+    ],
+    "leuwiliang": [
+      "amenity=school",
+      0.85,
+      20
+    ],
+    "hidran": [
+      "emergency=fire_hydrant",
+      0.875,
+      24
+    ],
+    "kran": [
+      "amenity=drinking_water",
+      1.0,
+      50
+    ],
+    "chatime": [
+      "amenity=cafe",
+      1.0,
+      48
+    ],
+    "kator": [
+      "office=government",
+      0.9523809523809523,
+      21
+    ],
+    "cn": [
+      "tourism=artwork",
+      0.9801980198019802,
+      101
+    ],
+    "snorkeling": [
+      "tourism=attraction",
+      0.8333333333333334,
+      24
+    ],
+    "gr": [
+      "tourism=artwork",
+      0.9333333333333333,
+      30
+    ],
+    "hydrant": [
+      "emergency=fire_hydrant",
+      1.0,
+      132
+    ],
+    "gdk": [
+      "emergency=fire_hydrant",
+      1.0,
+      95
+    ],
+    "501": [
+      "amenity=fuel",
+      1.0,
+      23
+    ],
+    "prwng": [
+      "shop=outdoor",
+      1.0,
+      30
+    ],
+    "150kv": [
+      "shop=outdoor",
+      1.0,
+      30
+    ],
+    "tnyan": [
+      "shop=outdoor",
+      1.0,
+      30
+    ],
+    "exs": [
+      "tourism=artwork",
+      0.9767441860465116,
+      43
+    ],
+    "dobo": [
+      "amenity=college",
+      0.8,
+      25
+    ],
+    "machine": [
+      "amenity=vending_machine",
+      0.85,
+      20
+    ],
+    "doyan": [
+      "amenity=restaurant",
+      1.0,
+      47
+    ],
+    "muhsolla": [
+      "amenity=place_of_worship",
+      0.989010989010989,
+      182
+    ]
+  },
+  "majority_fallback": "amenity=place_of_worship",
+  "coverage": 0.5656904846469277
+}

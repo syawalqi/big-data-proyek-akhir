@@ -1,0 +1,152 @@
+POI CLEANING REPORT
+===================
+
+input
+  input rows               : 468994
+  nameless rows            : 129704
+  named rows               : 339290
+
+dedup (same name.lower()+key+value, distance <= 75.0 m)
+  candidate pairs          : 34900
+  clusters (size >= 2)     : 7536
+  rows removed             : 13708
+  rows after dedup         : 325582
+
+class filter (>= 200 rows)
+  classes before           : 1098
+  classes kept             : 123
+  rows dropped by filter   : 15930
+
+final table
+  final rows               : 309652
+  final classes            : 123
+
+per-class counts (123 classes, descending)
+  amenity=place_of_worship        56527
+  amenity=school                  40330
+  amenity=restaurant              24086
+  office=government               20453
+  shop=convenience                12233
+  tourism=hotel                   10395
+  amenity=cafe                    8630
+  amenity=bank                    8352
+  amenity=clinic                  8086
+  amenity=kindergarten            6777
+  leisure=pitch                   5052
+  amenity=fuel                    4722
+  leisure=park                    4575
+  tourism=guest_house             4276
+  shop=kiosk                      4161
+  amenity=marketplace             4007
+  amenity=fast_food               3902
+  amenity=hospital                3794
+  amenity=pharmacy                3373
+  shop=supermarket                3011
+  amenity=atm                     2962
+  amenity=police                  2735
+  office=company                  2677
+  shop=clothes                    2126
+  tourism=attraction              2033
+  amenity=townhall                1938
+  shop=yes                        1880
+  amenity=university              1836
+  tourism=hostel                  1515
+  amenity=post_office             1499
+  amenity=community_centre        1388
+  leisure=sports_centre           1379
+  shop=bakery                     1326
+  shop=car_repair                 1271
+  amenity=bus_station             1263
+  amenity=parking                 1211
+  shop=mobile_phone               1207
+  amenity=social_facility         1161
+  amenity=college                 1141
+  office=yes                      1129
+  shop=hairdresser                1059
+  amenity=public_building         1037
+  shop=car                        1009
+  amenity=doctors                 978
+  shop=motorcycle                 952
+  shop=laundry                    939
+  tourism=viewpoint               935
+  shop=hardware                   927
+  tourism=artwork                 919
+  amenity=ferry_terminal          880
+  shop=mall                       880
+  amenity=food_court              783
+  amenity=library                 747
+  amenity=bar                     739
+  office=educational_institution  700
+  shop=electronics                673
+  shop=furniture                  655
+  tourism=museum                  651
+  shop=travel_agency              647
+  shop=beauty                     626
+  amenity=grave_yard              619
+  shop=copyshop                   605
+  leisure=swimming_pool           565
+  amenity=shelter                 539
+  shop=general                    535
+  shop=motorcycle_repair          535
+  amenity=dentist                 530
+  emergency=yes                   503
+  amenity=car_wash                501
+  tourism=apartment               487
+  tourism=camp_site               477
+  leisure=stadium                 470
+  tourism=motel                   470
+  tourism=information             461
+  shop=massage                    457
+  office=ngo                      450
+  shop=greengrocer                432
+  shop=ticket                     423
+  shop=gift                       417
+  shop=stationery                 415
+  leisure=fitness_centre          394
+  shop=department_store           386
+  leisure=garden                  383
+  shop=computer                   377
+  shop=variety_store              377
+  shop=books                      373
+  shop=doityourself               361
+  office=telecommunication        353
+  shop=jewelry                    352
+  amenity=toilets                 351
+  tourism=chalet                  346
+  amenity=fire_station            339
+  emergency=fire_hydrant          335
+  amenity=drinking_water          334
+  amenity=ice_cream               325
+  shop=coffee                     322
+  shop=shoes                      309
+  shop=optician                   307
+  leisure=resort                  299
+  shop=bicycle                    289
+  amenity=refugee_housing         287
+  shop=tyres                      282
+  office=insurance                279
+  amenity=motorcycle_parking      274
+  leisure=nature_reserve          274
+  shop=pet                        272
+  amenity=courthouse              263
+  office=association              260
+  shop=car_parts                  255
+  shop=sports                     252
+  amenity=animal_boarding         249
+  office=security                 248
+  amenity=prison                  246
+  shop=pawnbroker                 245
+  amenity=vending_machine         243
+  leisure=playground              238
+  leisure=water_park              237
+  shop=outdoor                    222
+  amenity=bureau_de_change        217
+  amenity=prep_school             217
+  amenity=studio                  216
+  shop=seafood                    213
+  shop=florist                    205
+
+splits
+  train rows=247710  sha256=4eafe36375df60654bc14128b805e44de882dc45174074047978160683904a6a
+  val   rows=30971  sha256=3b4faae7bf22114da9db725cf7efbd1371894c0f5e18ed4d8c81601d32977fa3
+  test  rows=30971  sha256=5811c12809f4ec204deec0a2060d2d0bd94f5ded39016e119eb0c4f0043df7f9

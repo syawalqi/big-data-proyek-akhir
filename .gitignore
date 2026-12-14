@@ -1,0 +1,14 @@
+# Python environments & caches
+.venv/
+.venv-spark/
+.venv-ml/
+__pycache__/
+*.py[cod]
+*.log
+
+# Large raw datasets & local caches
+*.pbf
+*.cache
+poi_full.csv
+poi_sample_500k.csv
+scripts/week9_logs/
